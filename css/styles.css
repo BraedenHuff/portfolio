@@ -387,6 +387,52 @@ a:hover { color: var(--berry-dark); }
 
 .footer p { margin-bottom: 0.5rem; }
 
+/* Footer: two tiers. Top: an invitation to get in touch on the left, Resume and
+   LinkedIn on the right. Bottom: copyright on the left, location on the right.
+   On phones everything stacks and centres. */
+.footer-top,
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+
+.footer-bottom {
+  margin-top: 1rem;
+  font-size: var(--fs-small);
+}
+
+.footer-bottom p { margin-bottom: 0; }
+
+.footer-cta {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-links a { white-space: nowrap; }
+
+@media (max-width: 575.98px) {
+  .footer-top,
+  .footer-bottom {
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .footer-bottom { gap: 0.25rem; }
+}
+
 .footer .social-link {
   color: var(--charcoal-bark);
   font-size: 1.5rem;
@@ -438,6 +484,71 @@ a:hover { color: var(--berry-dark); }
   --bs-btn-active-bg: var(--moss);
   --bs-btn-active-border-color: var(--moss);
   --bs-btn-focus-shadow-rgb: 79, 110, 64;
+}
+
+/* Back link at the top of each case study */
+.cs-back { margin-bottom: 0.75rem; }
+.cs-back a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0;
+  font-weight: 600;
+  text-decoration: none;
+}
+.cs-back a:hover { text-decoration: underline; }
+.cs-back .bi { transition: transform 0.15s ease; }
+.cs-back a:hover .bi { transform: translateX(-3px); }
+@media (prefers-reduced-motion: reduce) {
+  .cs-back .bi { transition: none; }
+  .cs-back a:hover .bi { transform: none; }
+}
+
+/* ---------- Heuristic score bars ---------- */
+.heat-table { --heat-low: var(--berry); --heat-ok: var(--moss); }
+.heat-table th, .heat-table td { vertical-align: middle; }
+.heat-table .heat-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.heat-table .heat-track {
+  flex: 1 1 auto;
+  height: 0.9rem;
+  min-width: 80px;
+  background-color: rgba(79, 110, 64, 0.14);
+  border-radius: 0.45rem;
+  overflow: hidden;
+}
+.heat-table .heat-fill {
+  display: block;
+  height: 100%;
+  border-radius: 0.45rem;
+  background-color: var(--heat-ok);
+}
+.heat-table .heat-fill.is-low { background-color: var(--heat-low); }
+.heat-table .heat-num {
+  flex: 0 0 2.5rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.heat-table tfoot th, .heat-table tfoot td { border-top: 2px solid currentColor; }
+@media (max-width: 575.98px) {
+  .heat-table { table-layout: fixed; font-size: 0.875rem; }
+  .heat-table th:first-child { width: 36%; }
+  .heat-table th, .heat-table td { padding-left: 0.35rem; padding-right: 0.35rem; }
+  .heat-table .heat-bar { flex-direction: column; align-items: stretch; gap: 0.2rem; }
+  .heat-table .heat-track { min-width: 0; height: 0.7rem; order: 2; }
+  .heat-table .heat-num { flex: none; }
+}
+.heat-legend { display: flex; flex-wrap: wrap; gap: 1rem; }
+.heat-legend .swatch {
+  display: inline-block;
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 0.3rem;
+  margin-right: 0.4rem;
+  vertical-align: -0.1rem;
 }
 
 /* ---------- Hero (index) ---------- */
@@ -603,6 +714,13 @@ a:hover { color: var(--berry-dark); }
   }
 }
 
+/* Diagram images drawn on a white background (e.g. the Field Museum before/after):
+   show the whole picture, with white filling any space the card adds around it. */
+.project-card .card-img-side.card-img-diagram {
+  object-fit: contain;
+  background-color: #fff;
+}
+
 /* Square mockup images (e.g. Project 2's laptop, with gradient space around it so
    any crop only trims background). On md and up, size it as 3:2 so the card stays
    the same height as the others; on stacked cards, frame the centre, where the
@@ -613,6 +731,57 @@ a:hover { color: var(--berry-dark); }
 
 @media (max-width: 767.98px) {
   .project-card .card-img-side.card-img-full-height.card-img-mockup { object-position: 50% 50%; }
+}
+
+/* Project 2 mockup: two laptops angled toward each other on the lesson's gold, one
+   a little lower and in front. Same behaviour as the Mosaic phones: the case-study
+   hero is a still in the "apart" pose, and on the project cards the laptops start
+   close together and ease apart (turning a touch further inward) on hover or focus.
+   Positions are percentages of a 3:2 stage; each laptop is 1356 x 761. */
+.laptop-hero {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  background-color: #F8DCAC;
+  container-type: size;
+}
+
+.laptop-duo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(100cqw, 150cqh);
+  aspect-ratio: 3 / 2;
+  transform: translate(-50%, -50%);
+  perspective: calc(min(100cqw, 150cqh) * 1.5);
+}
+
+.ld-laptop {
+  position: absolute;
+  display: block;
+  width: 57%;
+  height: auto;
+  filter: drop-shadow(0 0.7cqw 1cqw rgba(86, 52, 10, 0.28));
+  transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.ld-left  { left: 4%;  top: 16%; z-index: 1; transform: translateX(9%)  rotateY(14deg); }
+.ld-right { left: 39%; top: 33%; z-index: 2; transform: translateX(-9%) rotateY(-14deg); }
+
+/* Hero: still image in the apart pose */
+.laptop-hero .ld-laptop { transition: none; }
+.laptop-hero .ld-left  { transform: translateX(-3%) rotateY(18deg); }
+.laptop-hero .ld-right { transform: translateX(3%)  rotateY(-18deg); }
+
+/* Project cards */
+.project-card:hover .ld-left,
+.project-card:focus-within .ld-left  { transform: translateX(-3%) rotateY(18deg); }
+.project-card:hover .ld-right,
+.project-card:focus-within .ld-right { transform: translateX(3%)  rotateY(-18deg); }
+
+@media (prefers-reduced-motion: reduce) {
+  .ld-laptop { transition: none; }
 }
 
 /* Three-phone card mockups (Mosaic, Our Table) built from layers: the flat
@@ -851,6 +1020,23 @@ a:hover { color: var(--berry-dark); }
 }
 .cs-meta > div:last-child,
 .cs-meta > div:last-child > :last-child { margin-bottom: 0; }
+/* Lists in the meta block (My Role, Tools): each item gets a small marker and a hanging
+   indent, so an item that wraps onto a second line reads as one item, not two. */
+.cs-meta ul li {
+  position: relative;
+  padding-left: 0.9rem;
+}
+.cs-meta ul li + li { margin-top: 0.4rem; }
+.cs-meta ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 0.375rem;
+  height: 0.375rem;
+  border-radius: 50%;
+  background-color: var(--moss);
+}
 /* At A Glance hierarchy: heading > lead sentence > point headings (with a top rule) > body;
    meta labels are small caps-style labels so they read as reference info. */
 .cs-lead {
@@ -1066,6 +1252,23 @@ a:hover { color: var(--berry-dark); }
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+/* Long pages (menus, ticket flow) scroll inside the phone screen */
+.flow-screen.is-scroll {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+
+.flow-screen.is-scroll img {
+  height: auto;
+  object-fit: initial;
+}
+
+.flow-screen.is-scroll:focus-visible {
+  outline: 3px solid var(--berry);
+  outline-offset: 2px;
 }
 
 /* Before and After: two phones side by side, with the changed element outlined */

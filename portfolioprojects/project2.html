@@ -61,6 +61,11 @@
   <!-- Main content -->
   <main id="main" class="container-lg flex-grow-1 main-content case-study">
 
+    <!-- Back link -->
+    <nav class="cs-back" aria-label="Back to projects">
+      <a href="../projects.html"><i class="bi bi-arrow-left" aria-hidden="true"></i> Back to Projects</a>
+    </nav>
+
     <!-- Title -->
     <header class="row justify-content-center text-center mb-4 grow-in">
       <div class="col-12 col-lg-10">
@@ -71,7 +76,9 @@
 
     <div class="row justify-content-center cs-section grow-in grow-in-delay">
       <div class="col-12 col-lg-10">
-        <img src="../images/project2/laptop-mockup.jpg" class="cs-image" alt="The revised lesson&rsquo;s home page on a laptop screen: the interactive light rig, with a subject lit by key, fill and back light beside its overhead lighting plan">
+        <div class="laptop-hero" role="img" aria-label="Two laptops angled toward each other. The left one shows the revised lesson&rsquo;s home page: the interactive light rig, with a subject lit by key, fill and back light beside its overhead lighting plan. The right one shows the &ldquo;Identifying lights&rdquo; practice page: a film still outlined in three lit sections beside a multiple-choice question.">
+          <div class="laptop-duo" aria-hidden="true"><img src="../images/project2/laptop-duo-home.webp" class="ld-laptop ld-left" width="1356" height="761" alt=""><img src="../images/project2/laptop-duo-practice.webp" class="ld-laptop ld-right" width="1356" height="761" alt=""></div>
+        </div>
       </div>
     </div>
 
@@ -94,9 +101,8 @@
         <p class="cs-emphasis mb-1"><em>My Role</em></p>
         <ul class="list-unstyled">
           <li>Solo project</li>
-          <li>Learning designer</li>
-          <li>UX researcher</li>
-          <li>Front-end developer</li>
+          <li>Learning designer and UX researcher</li>
+          <li>Front-end development</li>
         </ul>
         </div>
         <div class="mb-3">
@@ -561,10 +567,17 @@
   <footer class="footer">
     <div class="container-lg">
       <div class="footer-inner">
-        <p>Copyright &copy; Braeden Huff | 2026</p>
-        <a class="social-link" href="https://www.linkedin.com/in/braeden-huff" target="_blank" rel="noopener noreferrer" aria-label="Braeden Huff on LinkedIn (opens in a new tab)">
-          <i class="bi bi-linkedin" aria-hidden="true"></i>
-        </a>
+        <div class="footer-top">
+          <a class="footer-cta" href="mailto:braedenmhuff@gmail.com">Let&rsquo;s work together!<i class="bi bi-envelope ms-2" aria-hidden="true"></i><span class="visually-hidden"> (opens your email app)</span></a>
+          <ul class="footer-links">
+            <li><a href="../images/Braeden_Huff_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume<i class="bi bi-box-arrow-up-right ms-1 small" aria-hidden="true"></i><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            <li><a class="social-link" href="https://www.linkedin.com/in/braeden-huff" target="_blank" rel="noopener noreferrer" aria-label="Braeden Huff on LinkedIn (opens in a new tab)"><i class="bi bi-linkedin" aria-hidden="true"></i></a></li>
+          </ul>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; Braeden Huff 2026</p>
+          <p class="footer-location"><i class="bi bi-geo-alt me-1" aria-hidden="true"></i>Chicago, IL</p>
+        </div>
       </div>
     </div>
   </footer>
