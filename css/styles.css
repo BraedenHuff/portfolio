@@ -28,6 +28,12 @@
   --btn-bg-hover: #6F3150;
   --shadow: rgba(31, 58, 46, 0.18);
 
+  /* Fixed colors for things drawn on top of screenshots (same in light and dark) */
+  --phone-bezel: #1C1D1F;
+  --phone-bezel-edge: #3A3C40;
+  --on-image-berry: #8A3F64;
+  --on-image-white: #FFFFFF;
+
   --bs-body-bg: var(--warm-linen);
   --bs-body-color: var(--charcoal-bark);
   --bs-link-color-rgb: 138, 63, 100;
@@ -713,6 +719,10 @@ a:hover { color: var(--berry-dark); }
     grid-template-columns: calc(33.333% - 1rem) 1fr;  /* half-width row: 2 + 4 columns */
   }
 
+  .about-group.about-group-wide-label {
+    grid-template-columns: 16rem 1fr;  /* room for "Design & Research Tools" */
+  }
+
   .about-group.about-group-full {
     grid-template-columns: calc(16.667% - 1.25rem) 1fr;  /* full-width row: 2 + 10 columns */
   }
@@ -832,7 +842,116 @@ a:hover { color: var(--berry-dark); }
   outline-offset: 2px;
   box-shadow: none;
 }
-.cs-meta { margin-bottom: 1rem; }
+/* Meta block (Timeframe, Role, Tools): sits on the same background as the cards */
+.cs-meta {
+  margin-bottom: 1rem;
+  padding: 1.25rem 1.5rem;
+  background-color: var(--sage-mist);
+  border-radius: 0.75rem;
+}
+.cs-meta > div:last-child,
+.cs-meta > div:last-child > :last-child { margin-bottom: 0; }
+/* At A Glance hierarchy: heading > lead sentence > point headings (with a top rule) > body;
+   meta labels are small caps-style labels so they read as reference info. */
+.cs-lead {
+  font-size: 1.2rem;
+  line-height: 1.45;
+  color: var(--deep-forest);
+  margin-bottom: 1.5rem;
+}
+.cs-glance .row > * > h5 {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  line-height: 1.2;
+  color: var(--berry);
+  border-top: 2px solid var(--moss);
+  padding-top: 0.6rem;
+  margin-bottom: 0.4rem !important;
+}
+.cs-meta .cs-emphasis {
+  font-size: 0.78rem;
+  font-style: normal;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.cs-meta .cs-emphasis em { font-style: normal; }
+/* Tablet: Timeframe, Role and Tools sit in one row under Challenge/Solution/Outcome */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .cs-meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+}
+
+/* Side headings: from large screens up, they share one column wide enough for
+   the longest ("My Design Process"), so none of them wrap. Smaller screens stack. */
+@media (min-width: 992px) {
+  .cs-label-col { flex: 0 0 auto; width: 15rem; }
+  .cs-label-col :is(h3, h4) { white-space: nowrap; }
+}
+
+/* ---------- Heuristic evaluation table ----------
+   A mirrored bar table: each heuristic sits between Letterboxd (left) and
+   Goodreads (right). Bars share one scale (16 = the longest bar), segments
+   run from least severe at the centre to most severe at the outer end. */
+.he-chart {
+  --he-s1: #CE8FB0; --he-s2: #AE6288; --he-s3: #843A5F; --he-s4: #4A1E35;
+  --he-muted: color-mix(in srgb, var(--charcoal-bark) 72%, transparent);
+  --he-rule: color-mix(in srgb, var(--moss) 22%, transparent);
+  --he-axis: color-mix(in srgb, var(--moss) 55%, transparent);
+  font-size: var(--fs-small);
+  line-height: 1.3;
+}
+[data-bs-theme="dark"] .he-chart { --he-s1: #7D4663; --he-s2: #A9628A; --he-s3: #D38CB2; --he-s4: #F6D5E5; }
+.he-chart :is(table, thead, tbody) { display: block; width: 100%; }
+.he-chart tr { display: grid; grid-template-columns: minmax(0, 1fr) 13rem minmax(0, 1fr); }
+.he-chart tr > * { grid-row: 1; min-width: 0; padding: 0; }
+.he-chart tr > .he-lb { grid-column: 1; }
+.he-chart tr > th[scope="row"], .he-chart .he-label { grid-column: 2; text-align: center; align-self: center; }
+.he-chart tr > .he-gr { grid-column: 3; }
+.he-chart thead tr { align-items: end; padding-bottom: 0.4rem; border-bottom: 1px solid var(--he-rule); }
+.he-chart thead th { font-weight: 400; }
+.he-chart thead .he-lb { text-align: right; padding-right: 0.5rem; }
+.he-chart thead .he-gr { text-align: left; padding-left: 0.5rem; }
+.he-chart thead .he-label { align-self: end; color: var(--he-muted); }
+.he-total, .he-note { display: block; }
+.he-app { font-family: var(--font-heading); font-size: var(--fs-body); font-weight: 700; color: var(--deep-forest); margin-right: 0.35rem; }
+.he-total strong { font-family: var(--font-heading); font-size: var(--fs-h4); color: var(--deep-forest); }
+.he-note { color: var(--he-muted); }
+.he-chart tbody tr { min-height: 1.65rem; border-bottom: 1px solid var(--he-rule); }
+.he-chart tbody th { font-weight: 400; padding: 0.15rem 0.35rem; }
+.he-num { font-weight: 700; color: var(--he-muted); margin-right: 0.15rem; }
+.he-chart tbody td { display: flex; align-items: center; gap: 0.4rem; }
+.he-chart tbody .he-lb { flex-direction: row-reverse; border-right: 2px solid var(--he-axis); }
+.he-chart tbody .he-gr { border-left: 2px solid var(--he-axis); }
+.he-bar { display: flex; gap: 2px; height: 1rem; flex: 0 0 calc((100% - 2.2rem) * var(--n) / 16); }
+.he-lb .he-bar { flex-direction: row-reverse; }
+.he-seg { flex: var(--v) 1 0; }
+.he-lb .he-seg:last-child { border-radius: 4px 0 0 4px; }
+.he-gr .he-seg:last-child { border-radius: 0 4px 4px 0; }
+.he-s1 { background: var(--he-s1); }
+.he-s2 { background: var(--he-s2); }
+.he-s3 { background: var(--he-s3); }
+.he-s4 { background: var(--he-s4); }
+.he-count { min-width: 1.4rem; font-weight: 700; }
+.he-lb .he-count { text-align: right; }
+.he-zero { font-weight: 400; color: var(--he-muted); padding: 0 0.35rem; }
+.he-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem 1.25rem; list-style: none; padding: 0; margin: 0.6rem 0 0; }
+.he-legend li { display: flex; align-items: center; gap: 0.35rem; }
+.he-key { width: 0.8rem; height: 0.8rem; border-radius: 3px; }
+.he-source { text-align: center; color: var(--he-muted); margin: 0.25rem 0 0; }
+/* Forced-colors mode keeps the bars visible */
+@media (forced-colors: active) { .he-seg, .he-key { forced-color-adjust: none; } }
+
+/* Phones: the heuristic name moves above its pair of bars */
+@media (max-width: 767.98px) {
+  .he-chart tr { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .he-chart { line-height: 1.2; }
+  .he-chart tbody tr > th[scope="row"] { grid-column: 1 / -1; grid-row: 1; padding-top: 0.2rem; }
+  .he-chart tbody tr > td { grid-row: 2; min-height: 1.15rem; }
+  .he-chart tbody tr { min-height: 0; }
+  .he-bar { height: 0.75rem; }
+  .he-chart tr > .he-lb { grid-column: 1; }
+  .he-chart tr > .he-gr { grid-column: 2; }
+  .he-chart .he-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+}
 
 .cs-eyebrow {
   color: var(--moss);
@@ -841,10 +960,67 @@ a:hover { color: var(--berry-dark); }
   font-size: var(--fs-body);
 }
 
+/* Top-of-page eyebrow above the h1: a paragraph that keeps the heading look */
+.cs-eyebrow-lead {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+
+/* Headline under an eyebrow label: section h2s sized and colored like the h3 headlines */
+.cs-headline {
+  color: var(--deep-forest);
+  font-size: var(--fs-h3);
+}
+
 .cs-image {
   width: 100%;
+  height: auto;  /* keeps the aspect ratio when width/height attributes are set */
   border-radius: 0.75rem;
   object-fit: cover;
+}
+
+/* Mosaic mockup: two phones on the same pink as the old mockup. Positions are percentages of
+   the 1009 x 1024 export. The case-study hero is a still (the "apart" pose); the project cards
+   start with the phones overlapping and ease them apart on hover. */
+.mockup-hero {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  background-color: #FECEDC;
+}
+.mockup-hero-stage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  height: 94%;
+  aspect-ratio: 1009 / 1024;
+  transform: translate(-50%, -50%);
+}
+.mh-phone {
+  position: absolute;
+  display: block;
+  height: auto;
+  transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.mh-left  { left: 0;       top: 0;      width: 47.97%; transform: translateX(9%);  z-index: 1; }
+.mh-right { left: 46.19%;  top: 14.94%; width: 53.82%; transform: translateX(-8%); z-index: 2; }
+
+/* Hero: still image in the apart pose */
+.mockup-hero .mh-phone { transition: none; }
+.mockup-hero .mh-left  { transform: translateX(-3%); }
+.mockup-hero .mh-right { transform: translateX(3%); }
+
+/* Project cards: same phones, sized from the card's image area */
+.card-phones .mockup-hero-stage { height: 100cqh; top: 51%; }  /* fills the card height with only a sliver trimmed */
+.project-card:hover .mh-left,
+.project-card:focus-within .mh-left  { transform: translateX(-3%); }
+.project-card:hover .mh-right,
+.project-card:focus-within .mh-right { transform: translateX(3%); }
+@media (prefers-reduced-motion: reduce) {
+  .mh-phone { transition: none; }
 }
 
 /* Wireframe placeholders, sized to the iPhone 17 Figma frame (402 x 874) */
@@ -858,88 +1034,73 @@ a:hover { color: var(--berry-dark); }
 
 .wireframe { object-fit: cover; }
 
-/* Click-through flow viewer (Before and After): one phone screen at a time inside a
-   phone frame, stepped through with the screen itself or the arrow buttons */
+/* Phone frame, used by the Before and After comparisons and the prototype video */
 .flow-viewer {
   width: 100%;
   max-width: 280px;
   margin: 0 auto;
 }
 
+/* Radii are percentages so the frame keeps its shape at any size */
 .flow-phone {
-  padding: 10px;
-  border-radius: 42px;
-  background: #1C1D1F;
-  box-shadow: inset 0 0 0 2px #3A3C40, 0 18px 40px -18px rgba(0, 0, 0, 0.45);
+  padding: 3.6%;
+  border-radius: 15% / 7.2%;
+  background: var(--phone-bezel);
+  box-shadow: inset 0 0 0 2px var(--phone-bezel-edge), 0 18px 40px -18px rgba(0, 0, 0, 0.45);
 }
 
 [data-bs-theme="dark"] .flow-phone {
-  box-shadow: inset 0 0 0 2px #3A3C40, 0 0 0 1px rgba(255, 255, 255, 0.12);
+  box-shadow: inset 0 0 0 2px var(--phone-bezel-edge), 0 0 0 1px rgba(255, 255, 255, 0.12);
 }
 
 .flow-screen {
   position: relative;
   aspect-ratio: 402 / 874;
   overflow: hidden;
-  border-radius: 32px;   /* clips the Figma frames' own rounded corners */
-  background: #FFFFFF;
-  cursor: pointer;
+  border-radius: 12.4% / 5.7%;   /* clips the Figma frames' own rounded corners */
+  background: var(--on-image-white);
 }
 
-/* Screens stack; the new one cross-fades in over the previous one, which stays
-   underneath until the fade finishes (timing matches FADE in the page script) */
 .flow-screen img {
-  position: absolute;
-  inset: 0;
-  display: none;
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-.flow-screen img.is-prev {
-  display: block;
-  z-index: 1;
+/* Before and After: two phones side by side, with the changed element outlined */
+.compare {
+  max-width: 500px;
+  margin: 0 auto;
 }
 
-.flow-screen img.is-active {
-  display: block;
-  z-index: 2;
-  animation: flowIn 0.6s ease;
+.compare-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
 }
 
-@keyframes flowIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
+.compare-mark {
+  position: absolute;
+  border: 3px solid var(--on-image-berry);
+  border-radius: 8px;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.9), 0 0 0 5px rgba(138, 63, 100, 0.25);
+  pointer-events: none;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .flow-screen img.is-active { animation: none; }
+@media (max-width: 575.98px) {
+  .compare-mark {
+    border-width: 2px;
+    border-radius: 6px;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.9), 0 0 0 3px rgba(138, 63, 100, 0.25);
+  }
 }
 
-/* Countdown to the next screen; filled by the page script */
-.flow-progress {
-  height: 4px;
-  margin: 1rem 10px 0;
-  overflow: hidden;
-  border-radius: 2px;
-  background: color-mix(in srgb, var(--moss) 22%, transparent);
-}
-
-.flow-progress span {
-  display: block;
-  height: 100%;
-  background: var(--moss);
-  transform: scaleX(0);
-  transform-origin: left center;
-}
-
-.flow-controls {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-  margin-top: 1rem;
+.compare-label {
+  margin: 0.5rem 0 0;
+  font-size: var(--fs-small);
+  font-weight: 700;
+  text-align: center;
 }
 
 .flow-btn {
@@ -973,16 +1134,72 @@ a:hover { color: var(--berry-dark); }
   stroke-linejoin: round;
 }
 
-.flow-status {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  margin: 0;
-  line-height: 1.3;
-  text-align: center;
+.flow-count { font-size: var(--fs-small); }
+
+/* Prototype walkthrough: a screen recording in the same phone frame, with a play badge
+   on the screen and a play button and scrubber underneath */
+.video-viewer .flow-screen { cursor: pointer; }
+
+.flow-screen video {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
-.flow-count { font-size: var(--fs-small); }
+.video-badge {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  border: 3px solid var(--on-image-white);
+  border-radius: 50%;
+  background: var(--on-image-berry);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  transform: translate(-50%, -50%);
+  pointer-events: none;   /* clicks go through to the screen */
+}
+
+.video-badge svg {
+  width: 30px;
+  height: 30px;
+  fill: var(--on-image-white);
+}
+
+.video-viewer.is-ready:not(.has-started) .video-badge { display: flex; }
+
+.video-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.video-controls[hidden] { display: none; }
+
+.video-toggle .icon-play path { fill: currentColor; }
+.video-toggle .icon-pause,
+.video-viewer.is-playing .video-toggle .icon-play { display: none; }
+.video-viewer.is-playing .video-toggle .icon-pause { display: block; }
+
+.video-seek {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  accent-color: var(--moss);
+  cursor: pointer;
+}
+
+.video-time {
+  flex: none;
+  font-variant-numeric: tabular-nums;
+}
 
 .wireframe-placeholder {
   display: flex;
@@ -1309,6 +1526,80 @@ a:hover { color: var(--berry-dark); }
   .process-steps .iterate-connector .iterate-arrows { transform: rotate(90deg); }
 }
 
+/* Mosaic design process: each icon in a card-colored circle with its label
+   directly below, instead of both inside a card. */
+.process-steps.has-iterate.icon-circles { --circle: 4.5rem; }
+
+.process-steps.has-iterate.icon-circles .step {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+}
+
+.process-steps.icon-circles .step-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--circle);
+  height: var(--circle);
+  margin: 0 auto 0.5rem;
+  border-radius: 50%;
+  background-color: var(--sage-mist);
+  font-size: 1.75rem;
+}
+
+@media (min-width: 768px) {
+  /* Equal columns keep the circles evenly spaced; each arrow sits midway
+     between two circles, level with their centres */
+  .process-steps.has-iterate.icon-circles { --step-gap-x: 0px; gap: 0; }
+  .process-steps.icon-circles li { position: relative; }
+  .process-steps.icon-circles li:not(:last-child)::after {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: var(--circle);
+    line-height: var(--circle);
+    transform: translateX(50%);
+  }
+  /* Arches run from one circle's centre to the next */
+  .process-steps.has-iterate.icon-circles li .iterate-loop { left: -50%; width: 100%; }
+}
+
+@media (max-width: 767.98px) {
+  .process-steps.has-iterate.icon-circles { --step-gap-y: 2.6rem; padding-top: 0.5rem; }
+  /* Sideways arches sit beside the circles and join their centres */
+  .process-steps.icon-circles .iterate-loop {
+    top: calc(var(--circle) / 2 - 100% - var(--step-gap-y));
+    left: calc(50% + var(--circle) / 2 + 0.4rem);
+    height: calc(100% + var(--step-gap-y));
+  }
+}
+
+/* Methods is laid out like Goals: heading in the side column, content beside it.
+   From large screens up the steps fill that column on one line. */
+.cs-methods .process-steps { margin-bottom: 0; }
+@media (min-width: 992px) {
+  .cs-methods .process-steps { flex-wrap: nowrap; align-items: stretch; gap: 0.4rem; }
+  .cs-methods .process-steps li { flex: 1 1 auto; gap: 0.4rem; }
+  .cs-methods .process-steps .step {
+    display: flex;
+    flex: 1 1 auto;
+    align-self: stretch;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.75rem;
+    padding: 0.75rem 0.5rem;
+  }
+}
+
+/* Narrower laptop widths: smaller steps so all five still fit beside the heading */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .cs-methods .process-steps { gap: 0.25rem; font-size: 0.8rem; }
+  .cs-methods .process-steps li { gap: 0.25rem; }
+  .cs-methods .process-steps .step { padding: 0.75rem 0.3rem; }
+  .cs-methods .process-steps .iterate-connector { font-size: 0.75rem; }
+}
+
 /* Pull quotes */
 .pull-quote {
   border-left: 4px solid var(--berry);
@@ -1324,7 +1615,72 @@ a:hover { color: var(--berry-dark); }
   border-radius: 0.75rem;
 }
 
+/* Goal cards: same background as the other cards, with accent-colored text */
+.goal-card {
+  --bs-card-color: var(--berry);
+  background-color: var(--sage-mist);
+  border: none;
+  border-radius: 0.75rem;
+}
+
+.goal-card .card-body { color: var(--berry); }
+
+.goal-title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
 /* Stat highlight */
+/* SUS score: the circle and colors follow the My Design Process icons (sage-mist circle, moss icon, deep-forest label) */
+.stat-circle {
+  flex: none;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 10rem;
+  height: 10rem;
+  border-radius: 50%;
+  background-color: var(--sage-mist);
+}
+
+.stat-circle .stat {
+  display: block;
+  min-width: 4ch;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  color: var(--moss);
+}
+
+.stat-circle .stat-unit {
+  margin-top: 0.35rem;
+  color: var(--moss);
+  font-weight: 700;
+  font-size: var(--fs-small, 0.875rem);
+  line-height: 1;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: center;
+}
+
+.stat-label {
+  color: var(--deep-forest);
+  font-weight: 700;
+}
+
+.stat {
+  display: inline-block;
+  min-width: 3.6ch;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
 .stat {
   font-family: var(--font-heading);
   font-size: var(--fs-h1);
@@ -1338,6 +1694,29 @@ a:hover { color: var(--berry-dark); }
   border: 2px dashed var(--moss);
   border-radius: 0.75rem;
 }
+
+/* ---------- Case study: learning objectives, lesson map, site strips ---------- */
+.lo-card { background: var(--sage-mist); border: 0; }
+.lo-level { font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--moss); }
+.lesson-map { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; margin: 1rem 0; padding: 0; counter-reset: stage; }
+@media (min-width: 768px) { .lesson-map { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1200px) { .lesson-map { grid-template-columns: repeat(6, 1fr); } }
+.lesson-stage { background: var(--sage-mist); border-radius: .75rem; padding: .85rem; display: flex; flex-direction: column; gap: .25rem; }
+.lesson-num { width: 1.75rem; height: 1.75rem; border-radius: 50%; background: var(--moss); color: #fff; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; font-size: .85rem; }
+.lesson-name { font-weight: 700; line-height: 1.2; }
+.site-strip { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+@media (min-width: 992px) { .site-strip { grid-template-columns: repeat(4, 1fr); } }
+.site-frame { border: 1px solid var(--moss); border-radius: .6rem; overflow: hidden; background: var(--sage-mist); }
+.site-frame img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+.site-shot figcaption { text-align: center; }
+
+/* ---------- Case study: Bloom matrix, scope cards ---------- */
+.scope-card { background: var(--sage-mist); border: 0; }
+.scope-cut li { text-decoration: line-through; opacity: .7; }
+.lo-chip { display: inline-block; background: var(--moss); color: #fff; font-size: .75rem; font-weight: 700; letter-spacing: .04em; padding: .15rem .5rem; border-radius: 999px; margin: .1rem .25rem .1rem 0; white-space: nowrap; }
+
+.lo-block { border-top: 1px solid var(--bs-border-color); padding-top: 1.25rem; margin-top: 1.5rem; }
+.lo-block figure img { border: 1px solid var(--bs-border-color); background: #fff; }
 
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
@@ -1353,3 +1732,16 @@ a:hover { color: var(--berry-dark); }
   .project-card:hover .cp-phone,
   .project-card:focus-within .cp-phone { transform: none; }
 }
+
+/* Learner dots (Testing with Learners): one dot per learner */
+.dot {
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 50%;
+  border: 2px solid var(--dot-color, var(--moss));
+  box-sizing: border-box;
+  flex: none;
+}
+.dot-berry { --dot-color: var(--berry); }
+.dot-filled { background: var(--dot-color, var(--moss)); }
+.dot-label { width: 4.5rem; white-space: nowrap; }
