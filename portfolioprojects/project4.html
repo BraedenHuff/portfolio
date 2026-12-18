@@ -6,6 +6,8 @@
   <script>(function(){var t='light',u=new URL(location.href),q=u.searchParams.get('theme');try{if(q==='dark'||q==='light')localStorage.setItem('theme',q);if(localStorage.getItem('theme')==='dark')t='dark'}catch(e){if(q==='dark')t='dark'}if(u.searchParams.has('theme')){u.searchParams.delete('theme');history.replaceState(null,'',u)}document.documentElement.setAttribute('data-bs-theme',t)})();</script>
   <title>Our Table Case Study | Braeden Huff</title>
   <meta name="description" content="Our Table: a UX case study by Braeden Huff.">
+  <!-- Not linked from the site yet. Delete the next line when this case study launches. -->
+  <meta name="robots" content="noindex, nofollow">
   <!-- Favicons (from the logo site): favicon.ico holds the 16px and 32px browser icons;
        48px is the size Google Search shows; 180px is the iPhone/iPad home-screen icon -->
   <link rel="icon" type="image/x-icon" sizes="16x16 32x32" href="../favicon.ico">
@@ -43,7 +45,7 @@
           <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="../aboutme.html">About Me</a></li>
           <li class="nav-item"><a class="nav-link active" aria-current="true" href="../projects.html">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="mailto:braedenmhuff@gmail.com">Contact<i class="bi bi-box-arrow-up-right ms-1 small" aria-hidden="true"></i><span class="visually-hidden"> (opens your email app)</span></a></li>
         </ul>
         <!-- Dark mode switch: right end of the navbar on lg, below the links in the phone menu -->
         <div class="theme-toggle-wrap">
@@ -62,38 +64,35 @@
   <main id="main" class="container-lg flex-grow-1 main-content case-study">
 
     <!-- Title -->
-    <header class="text-center mb-4 grow-in">
-      <h4 class="cs-eyebrow">Our Table | Lorem Ipsum Dolor</h4>
-      <h1 class="mx-auto" style="max-width: 900px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.</h1>
+    <header class="row justify-content-center text-center mb-4 grow-in">
+      <div class="col-12 col-lg-10">
+        <p class="cs-eyebrow cs-eyebrow-lead">Our Table | Lorem Ipsum Dolor</p>
+        <h1 style="text-wrap: balance;">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.</h1>
+      </div>
     </header>
 
     <div class="row justify-content-center cs-section grow-in grow-in-delay">
-      <div class="col-12 col-lg-8">
-        <figure class="mb-0">
-          <img src="../images/project4/ourtable-mockup.jpg" class="cs-image" alt="Three Our Table screens on phones: capturing Aunt Rosa&rsquo;s adobo by voice, browsing recipes shared in your circles, and a recipe with notes from the cooks who made it">
-          <figcaption class="small mt-2 text-center">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</figcaption>
-        </figure>
+      <div class="col-12 col-lg-10">
+        <img src="../images/project4/ourtable-mockup.jpg" class="cs-image" alt="Three Our Table screens on phones: capturing Aunt Rosa&rsquo;s adobo by voice, browsing recipes shared in your circles, and a recipe with notes from the cooks who made it">
       </div>
     </div>
 
     <!-- Overview -->
-    <section class="row cs-section" aria-labelledby="overview">
-      <div class="col-12 col-lg-2"><h4 id="overview">Project Overview</h4></div>
-      <div class="col-12 col-lg-10">
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
-        <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>
+    <section class="row cs-glance" aria-labelledby="overview">
+      <div class="col-12 cs-label-col">
+        <h4 id="overview" aria-level="2">At A Glance</h4>
       </div>
-    </section>
-
-    <hr class="cs-divider cs-divider-tight">
-
-    <!-- Timeframe, Role & Tools -->
-    <div class="row cs-meta gy-4">
-      <div class="col-12 col-lg-4">
+      <div class="col-12 col-lg">
+        <p class="cs-lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+      </div>
+      <div class="w-100"></div>
+      <div class="col-12 cs-label-col order-3 order-lg-0 mt-4 mt-lg-0">
+        <div class="cs-meta">
+        <div class="mb-3">
         <p class="cs-emphasis mb-1"><em>Timeframe</em></p>
         <p>Lorem ipsum</p>
-      </div>
-      <div class="col-12 col-lg-4">
+        </div>
+        <div class="mb-3">
         <p class="cs-emphasis mb-1"><em>My Role</em></p>
         <ul class="list-unstyled">
           <li>Lorem ipsum dolor</li>
@@ -101,391 +100,270 @@
           <li>Adipiscing elit</li>
           <li>Sed do eiusmod</li>
         </ul>
-      </div>
-      <div class="col-12 col-lg-4">
-        <p class="cs-emphasis mb-1"><em>Tools</em></p>
+        </div>
+        <div class="mb-3">
+        <p class="cs-emphasis mb-1"><em>Tools &amp; Frameworks</em></p>
         <ul class="list-unstyled">
           <li>Lorem ipsum</li>
           <li>Dolor sit</li>
           <li>Amet</li>
+          <li>Consectetur</li>
+        </ul>
+        </div>
+        </div>
+      </div>
+      <div class="col-12 col-lg">
+        <div class="row gy-3">
+          <div class="col-12 col-md-4">
+            <h5 class="cs-emphasis mb-1">The Challenge</h5>
+            <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+          </div>
+          <div class="col-12 col-md-4">
+            <h5 class="cs-emphasis mb-1">The Solution</h5>
+            <p class="mb-0">Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+          </div>
+          <div class="col-12 col-md-4">
+            <h5 class="cs-emphasis mb-1">The Outcome</h5>
+            <p class="mb-0">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="cs-divider">
+
+    <!-- Design Process -->
+    <section class="row cs-section" aria-labelledby="process">
+      <div class="col-12 cs-label-col"><h4 id="process" aria-level="2">My Design Process</h4></div>
+      <div class="col-12 col-lg">
+        <ol class="process-steps has-iterate icon-circles reveal mb-0" aria-labelledby="process">
+          <li><span class="step"><i class="bi bi-compass step-icon" aria-hidden="true"></i>Lorem</span></li>
+          <li><span class="step"><i class="bi bi-search step-icon" aria-hidden="true"></i>Ipsum</span></li>
+          <li><span class="step"><i class="bi bi-lightbulb step-icon" aria-hidden="true"></i>Dolor</span></li>
+          <li>
+            <span class="step-wrap">
+              <span class="step"><i class="bi bi-vector-pen step-icon" aria-hidden="true"></i>Sit Amet</span>
+              <span class="iterate-loop">Iterate <span class="iterate-arc" aria-hidden="true"></span></span>
+            </span>
+          </li>
+          <li>
+            <span class="step-wrap">
+              <span class="step"><i class="bi bi-clipboard-check step-icon" aria-hidden="true"></i>Elit</span>
+              <span class="iterate-loop">Iterate <span class="iterate-arc" aria-hidden="true"></span></span>
+            </span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Goals -->
+    <section class="row cs-section" aria-labelledby="goals">
+      <div class="col-12 cs-label-col"><h4 id="goals" aria-level="2">Goals</h4></div>
+      <div class="col-12 col-lg">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+
+        <ul class="row g-3 list-unstyled mb-0">
+          <li class="col-12 col-md-4">
+            <div class="card goal-card h-100">
+              <div class="card-body">
+                <p class="goal-title fs-5 mb-0">Lorem ipsum dolor sit amet</p>
+              </div>
+            </div>
+          </li>
+          <li class="col-12 col-md-4">
+            <div class="card goal-card h-100">
+              <div class="card-body">
+                <p class="goal-title fs-5 mb-0">Consectetur adipiscing elit</p>
+              </div>
+            </div>
+          </li>
+          <li class="col-12 col-md-4">
+            <div class="card goal-card h-100">
+              <div class="card-body">
+                <p class="goal-title fs-5 mb-0">Sed do eiusmod tempor</p>
+              </div>
+            </div>
+          </li>
         </ul>
       </div>
-    </div>
+    </section>
 
-    <!-- Case study tabs: the full write-up, or a TLDR of the problem, solution and outcome -->
-    <ul class="nav cs-tabs" role="tablist">
-      <li class="nav-item" role="presentation">
-        <button class="nav-link active" id="full-tab" data-bs-toggle="tab" data-bs-target="#case-study-full" type="button" role="tab" aria-controls="case-study-full" aria-selected="true">Full Case Study</button>
-      </li>
-      <li class="nav-item" role="presentation">
-        <button class="nav-link" id="tldr-tab" data-bs-toggle="tab" data-bs-target="#tldr" type="button" role="tab" aria-controls="tldr" aria-selected="false">TLDR</button>
-      </li>
-    </ul>
+    <!-- Methods -->
+    <section class="row cs-section cs-methods" aria-labelledby="methods">
+      <div class="col-12 cs-label-col"><h4 id="methods" aria-level="2">Methods</h4></div>
+      <div class="col-12 col-lg">
+        <ol class="process-steps reveal">
+          <li><span class="step">Lorem Ipsum</span></li>
+          <li><span class="step">Dolor Sit</span></li>
+          <li class="iterate-next">
+            <span class="step">Amet Consectetur</span>
+            <span class="iterate-connector"><span class="iterate-arrows" aria-hidden="true">&#8644;</span>Iterate</span>
+          </li>
+          <li><span class="step">Adipiscing Elit</span></li>
+          <li><span class="step">Sed Do Eiusmod</span></li>
+        </ol>
+      </div>
+    </section>
 
-    <div class="tab-content">
-      <div class="tab-pane fade show active" id="case-study-full" role="tabpanel" aria-labelledby="full-tab" tabindex="0">
-        <!-- The Challenge -->
-        <section class="row cs-section" aria-labelledby="challenge">
-          <div class="col-12 col-lg-2"><h4 id="challenge">The Challenge</h4></div>
-          <div class="col-12 col-lg-10">
-            <p class="cs-emphasis"><em>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</em></p>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Duis mollis, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit. Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+    <!-- Research -->
+    <section class="cs-section" aria-labelledby="research">
+      <div class="row cs-section gy-4 align-items-center">
+        <div class="col-12 col-lg-6">
+          <p class="cs-eyebrow fw-bold mb-1">Research: Lorem Ipsum</p>
+          <h2 id="research" class="cs-headline">Lorem ipsum dolor sit amet consectetur</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+        </div>
+        <div class="col-12 col-lg-6">
+          <figure class="mb-0">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" class="cs-image reveal" alt="Placeholder image">
+            <figcaption class="small mt-2 text-center">Lorem ipsum dolor sit amet</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <p class="cs-eyebrow fw-bold mb-1">Research: Dolor Sit</p>
+      <h2 class="cs-headline">Adipiscing elit sed do eiusmod</h2>
+      <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+      <div class="row g-3 my-3">
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card lit-card h-100">
+            <div class="card-body">
+              <h3 class="fs-5">Lorem ipsum.</h3>
+              <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
           </div>
-        </section>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card lit-card h-100">
+            <div class="card-body">
+              <h3 class="fs-5">Dolor sit amet.</h3>
+              <p class="mb-0">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card lit-card h-100">
+            <div class="card-body">
+              <h3 class="fs-5">Consectetur elit.</h3>
+              <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card lit-card h-100">
+            <div class="card-body">
+              <h3 class="fs-5">Sed do eiusmod.</h3>
+              <p class="mb-0">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+            </div>
+          </div>
+        </div>
+      </div>
 
-        <!-- Goals -->
-        <section class="row cs-section" aria-labelledby="goals">
-          <div class="col-12 col-lg-2"><h4 id="goals">Goals</h4></div>
-          <div class="col-12 col-lg-10">
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec ullamcorper nulla non metus auctor fringilla. Vestibulum id ligula porta felis euismod semper:</p>
+      <div class="cs-callout">
+        <p class="mb-0"><strong>Research &rarr; Design:</strong> Lorem ipsum dolor sit amet &middot; Consectetur adipiscing elit &middot; Sed do eiusmod tempor</p>
+      </div>
+    </section>
+
+    <!-- Testing -->
+    <section class="cs-section" aria-labelledby="testing">
+      <p class="cs-eyebrow fw-bold mb-1">Usability Testing</p>
+      <h2 id="testing" class="cs-headline">Lorem ipsum dolor sit amet consectetur</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+
+      <table class="table my-4">
+        <thead>
+          <tr><th scope="col" class="w-50">Lorem ipsum</th><th scope="col">Dolor sit amet</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Lorem ipsum dolor sit amet consectetur</td><td>Adipiscing elit sed do eiusmod</td></tr>
+          <tr><td>Ut enim ad minim veniam quis nostrud</td><td>Duis aute irure dolor in reprehenderit</td></tr>
+        </tbody>
+      </table>
+
+      <details>
+        <summary class="cs-emphasis mb-3">Test details</summary>
+        <div class="row mb-3">
+          <div class="col-12 cs-label-col"><h3 class="fs-5">Participants</h3></div>
+          <div class="col-12 col-lg">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+        </div>
+        <div class="row mb-3">
+          <div class="col-12 cs-label-col"><h3 class="fs-5">Metrics Tracked</h3></div>
+          <div class="col-12 col-lg">
             <ul>
               <li>Lorem ipsum dolor sit amet</li>
               <li>Consectetur adipiscing elit</li>
-              <li>Sed do eiusmod tempor incididunt</li>
+              <li>Sed do eiusmod tempor</li>
             </ul>
           </div>
-        </section>
-
-        <!-- Design Process -->
-        <section class="cs-section" aria-labelledby="process">
-          <h4 id="process" class="mb-4">My Design Process</h4>
-          <ol class="process-steps has-iterate reveal">
-            <li><span class="step"><i class="bi bi-compass step-icon" aria-hidden="true"></i>Lorem</span></li>
-            <li><span class="step"><i class="bi bi-search step-icon" aria-hidden="true"></i>Ipsum</span></li>
-            <li><span class="step"><i class="bi bi-lightbulb step-icon" aria-hidden="true"></i>Dolor</span></li>
-            <li>
-              <span class="step-wrap">
-                <span class="step"><i class="bi bi-clipboard-check step-icon" aria-hidden="true"></i>Sit Amet</span>
-                <span class="iterate-loop">Iterate <span class="iterate-arc" aria-hidden="true"></span></span>
-              </span>
-            </li>
-            <li>
-              <span class="step-wrap">
-                <span class="step"><i class="bi bi-vector-pen step-icon" aria-hidden="true"></i>Elit</span>
-                <span class="iterate-loop">Iterate <span class="iterate-arc" aria-hidden="true"></span></span>
-              </span>
-            </li>
-          </ol>
-        </section>
-
-        <!-- Methods -->
-        <section class="cs-section" aria-labelledby="methods">
-          <h4 id="methods" class="mb-4">Methods</h4>
-          <ol class="process-steps reveal">
-            <li><span class="step">Lorem Ipsum</span></li>
-            <li><span class="step">Dolor Sit</span></li>
-            <li class="iterate-next">
-              <span class="step">Amet Consectetur</span>
-              <span class="iterate-connector"><span class="iterate-arrows" aria-hidden="true">&#8644;</span>Iterate</span>
-            </li>
-            <li><span class="step">Adipiscing Elit</span></li>
-            <li><span class="step">Sed Do Eiusmod</span></li>
-          </ol>
-        </section>
-
-        <!-- Research -->
-        <section class="cs-section" aria-labelledby="research">
-          <h2 id="research">Research</h2>
-
-          <div class="row cs-section gy-4 align-items-center">
-            <div class="col-12 col-lg-6">
-              <h3>Lorem Ipsum Dolor</h3>
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean lacinia bibendum nulla sed consectetur. Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor auctor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>
-              <p>Etiam porta sem malesuada magna mollis euismod. Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Praesent commodo cursus magna, vel scelerisque nisl consectetur et.</p>
-            </div>
-            <div class="col-12 col-lg-6">
-              <div class="table-responsive reveal">
-                <table class="table mb-0">
-                  <caption class="small">Lorem ipsum dolor sit amet</caption>
-                  <thead>
-                    <tr><th scope="col">Lorem</th><th scope="col">Ipsum</th><th scope="col">Dolor</th></tr>
-                  </thead>
-                  <tbody>
-                    <tr><td>Lorem ipsum dolor</td><td>00</td><td>00%</td></tr>
-                    <tr><td>Sit amet</td><td>00</td><td>00%</td></tr>
-                    <tr><td>Consectetur</td><td>00</td><td>00%</td></tr>
-                    <tr><td>Adipiscing elit</td><td>00</td><td>00%</td></tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          </div>
-
-          <div class="row cs-section gy-4 align-items-center">
-            <div class="col-12 col-lg-6 order-lg-last">
-              <h3>Sit Amet Consectetur</h3>
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras justo odio, dapibus ac facilisis in, egestas eget quam. Donec id elit non mi porta gravida at eget metus.</p>
-              <ul>
-                <li><strong>Lorem:</strong> Ipsum dolor sit amet, consectetur adipiscing elit.</li>
-                <li><strong>Dolor:</strong> Sed do eiusmod tempor incididunt ut labore.</li>
-                <li><strong>Amet:</strong> Ut enim ad minim veniam, quis nostrud exercitation.</li>
-              </ul>
-            </div>
-            <div class="col-12 col-lg-6">
-              <figure class="mb-0">
-                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80" class="cs-image reveal" alt="Placeholder image">
-                <figcaption class="small mt-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</figcaption>
-              </figure>
-            </div>
-          </div>
-
-          <div class="cs-callout">
-            <p class="mb-0"><strong>Lorem &rarr; Ipsum:</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas faucibus mollis interdum. Nulla vitae elit libero, a pharetra augue. Vestibulum id ligula porta felis euismod semper.</p>
-          </div>
-        </section>
-
-        <!-- Test planning -->
-        <section class="cs-section" aria-labelledby="planning">
-          <h2 id="planning">Lorem Ipsum Dolor</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur blandit tempus porttitor. Nulla vitae elit libero, a pharetra augue. Aenean eu leo quam, pellentesque ornare sem lacinia quam venenatis vestibulum.</p>
-          <div class="row g-4 mt-1">
-            <div class="col-12 col-lg-4">
-              <div class="card lit-card h-100">
-                <div class="card-body">
-                  <p class="cs-emphasis mb-2"><em>Lorem</em></p>
-                  <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
-                </div>
-              </div>
-            </div>
-            <div class="col-12 col-lg-4">
-              <div class="card lit-card h-100">
-                <div class="card-body">
-                  <p class="cs-emphasis mb-2"><em>Ipsum</em></p>
-                  <p class="mb-0">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.</p>
-                </div>
-              </div>
-            </div>
-            <div class="col-12 col-lg-4">
-              <div class="card lit-card h-100">
-                <div class="card-body">
-                  <p class="cs-emphasis mb-2"><em>Dolor</em></p>
-                  <p class="mb-0">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="row mt-5">
-            <div class="col-12 col-lg-2"><h4>Lorem Ipsum</h4></div>
-            <div class="col-12 col-lg-10">
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sed odio dui. Nullam quis risus eget urna mollis ornare vel eu leo. Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor auctor.</p>
-              <div class="cs-callout">
-                <p class="mb-0"><strong>What we changed:</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam porta sem malesuada magna mollis euismod. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- Usability testing -->
-        <section class="cs-section" aria-labelledby="testing">
-          <h2 id="testing">Usability Testing</h2>
-
-          <div class="row mb-3">
-            <div class="col-12 col-lg-2"><h4>Participants</h4></div>
-            <div class="col-12 col-lg-10">
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras mattis consectetur purus sit amet fermentum. Maecenas sed diam eget risus varius blandit sit amet non magna.</p>
-            </div>
-          </div>
-          <div class="row mb-3">
-            <div class="col-12 col-lg-2"><h4>Scenarios</h4></div>
-            <div class="col-12 col-lg-10">
-              <ul class="list-unstyled">
-                <li class="mb-3"><strong>Task 1:</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.</li>
-                <li class="mb-3"><strong>Task 2:</strong> Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</li>
-                <li><strong>Task 3:</strong> Duis aute irure dolor in reprehenderit in voluptate velit esse cillum.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="row mb-3">
-            <div class="col-12 col-lg-2"><h4>Metrics Tracked</h4></div>
-            <div class="col-12 col-lg-10">
-              <ul>
-                <li>Lorem ipsum dolor sit amet</li>
-                <li>Consectetur adipiscing elit</li>
-                <li>Sed do eiusmod tempor incididunt</li>
-                <li>Ut labore et dolore magna aliqua</li>
-              </ul>
-            </div>
-          </div>
-          <div class="row">
-            <div class="col-12 col-lg-2"><h4>Results</h4></div>
-            <div class="col-12 col-lg-10">
-              <div class="cs-callout d-flex flex-wrap align-items-center gap-3 mb-3">
-                <span class="stat">00%</span>
-                <span>Lorem ipsum dolor sit amet, consectetur adipiscing elit</span>
-              </div>
-              <div class="table-responsive mb-3">
-                <table class="table">
-                  <caption class="small">Lorem ipsum dolor sit amet, consectetur adipiscing elit</caption>
-                  <thead>
-                    <tr><th scope="col">Lorem</th><th scope="col">Ipsum</th><th scope="col">Dolor</th><th scope="col">Sit</th><th scope="col">Amet</th></tr>
-                  </thead>
-                  <tbody>
-                    <tr><td>Lorem ipsum dolor</td><td>00%</td><td>0.0</td><td>0.0</td><td>Lorem ipsum</td></tr>
-                    <tr><td>Sit amet consectetur</td><td>00%</td><td>0.0</td><td>0.0</td><td>Lorem ipsum</td></tr>
-                    <tr><td>Adipiscing elit</td><td>00%</td><td>0.0</td><td>0.0</td><td>Lorem ipsum</td></tr>
-                  </tbody>
-                </table>
-              </div>
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec ullamcorper nulla non metus auctor fringilla. Aenean lacinia bibendum nulla sed consectetur. Curabitur blandit tempus porttitor.</p>
-            </div>
-          </div>
-        </section>
-
-        <!-- Findings -->
-        <section class="cs-section" aria-labelledby="findings">
-          <h2 id="findings">Lorem Ipsum Dolor</h2>
-
-          <div class="row cs-section gy-4 align-items-center">
-            <div class="col-12 col-lg-6">
-              <h3>Lorem ipsum dolor sit amet</h3>
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Morbi leo risus, porta ac consectetur ac, vestibulum at eros.</p>
-            </div>
-            <div class="col-12 col-lg-6">
-              <figure class="mb-0">
-                <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1000&q=80" class="cs-image reveal" alt="Placeholder image">
-                <figcaption class="small mt-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</figcaption>
-              </figure>
-            </div>
-          </div>
-
-          <div class="row cs-section gy-4 align-items-center">
-            <div class="col-12 col-lg-6 order-lg-last">
-              <h3>Consectetur adipiscing elit</h3>
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh.</p>
-            </div>
-            <div class="col-12 col-lg-6">
-              <figure class="mb-0">
-                <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=1000&q=80" class="cs-image reveal" alt="Placeholder image">
-                <figcaption class="small mt-2">Sed do eiusmod tempor incididunt ut labore.</figcaption>
-              </figure>
-            </div>
-          </div>
-
-          <div class="row cs-section gy-4 align-items-center">
-            <div class="col-12 col-lg-6">
-              <h3>Sed do eiusmod tempor incididunt</h3>
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean eu leo quam. Pellentesque ornare sem lacinia quam venenatis vestibulum. Etiam porta sem malesuada magna mollis euismod.</p>
-            </div>
-            <div class="col-12 col-lg-6">
-              <figure class="mb-0">
-                <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1000&q=80" class="cs-image reveal" alt="Placeholder image">
-                <figcaption class="small mt-2">Ut enim ad minim veniam, quis nostrud exercitation.</figcaption>
-              </figure>
-            </div>
-          </div>
-        </section>
-
-        <!-- Recommendations -->
-        <section class="cs-section" aria-labelledby="recommendations">
-          <h2 id="recommendations">Sit Amet Consectetur</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum id ligula porta felis euismod semper.</p>
-
-          <div class="row mt-4 mb-3">
-            <div class="col-12 col-lg-2"><h4>Lorem ipsum</h4></div>
-            <div class="col-12 col-lg-10">
-              <p><strong>Lorem ipsum.</strong> Dolor sit amet, consectetur adipiscing elit. Cras justo odio, dapibus ac facilisis in, egestas eget quam. Donec id elit non mi porta gravida at eget metus.</p>
-              <figure class="my-4">
-                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" class="cs-image reveal" alt="Placeholder image">
-                <figcaption class="small mt-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</figcaption>
-              </figure>
-            </div>
-          </div>
-
-          <div class="row mb-3">
-            <div class="col-12 col-lg-2"><h4>Dolor sit amet</h4></div>
-            <div class="col-12 col-lg-10">
-              <p><strong>Lorem ipsum.</strong> Dolor sit amet, consectetur adipiscing elit. Maecenas sed diam eget risus varius blandit sit amet non magna.</p>
-            </div>
-          </div>
-        </section>
-
-        <!-- Before / after slider (placeholder images: swap in your before and after screens) -->
-        <div class="row justify-content-center cs-section">
-          <figure class="col-12 col-lg-8 mb-0 reveal">
-            <div class="ba-slider">
-              <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1600&h=1200&q=80" class="ba-img" alt="After: placeholder image">
-              <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=1600&h=1200&q=80" class="ba-img ba-before" alt="Before: placeholder image">
-              <span class="ba-label ba-label-before" aria-hidden="true">Before</span>
-              <span class="ba-label ba-label-after" aria-hidden="true">After</span>
-              <span class="ba-handle" aria-hidden="true"></span>
-              <input type="range" class="ba-range" min="0" max="100" value="50" aria-label="Before and after comparison: slide to reveal more of the before or after image">
-            </div>
-            <figcaption class="small mt-2 text-center">Lorem ipsum dolor sit amet: drag to compare</figcaption>
-          </figure>
         </div>
-
-        <section class="cs-section" aria-labelledby="rec-support">
-          <div class="row">
-            <div class="col-12 col-lg-2"><h4 id="rec-support">Consectetur elit</h4></div>
-            <div class="col-12 col-lg-10">
-              <p><strong>Lorem ipsum.</strong> Dolor sit amet, consectetur adipiscing elit. Nullam id dolor id nibh ultricies vehicula ut id elit. Sed posuere consectetur est at lobortis.</p>
-              <figure class="my-4">
-                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" class="cs-image reveal" alt="Placeholder image">
-                <figcaption class="small mt-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</figcaption>
-              </figure>
-            </div>
+        <div class="row mb-3">
+          <div class="col-12 cs-label-col"><h3 class="fs-5">Success Criteria</h3></div>
+          <div class="col-12 col-lg">
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
           </div>
-        </section>
+        </div>
+      </details>
 
-        <!-- Closing -->
-        <section class="row cs-section" aria-labelledby="closing">
-          <div class="col-12 text-center"><h4 id="closing">Closing / Future Work</h4></div>
-          <div class="col-12">
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed posuere consectetur est at lobortis. Nullam id dolor id nibh ultricies vehicula ut id elit. Donec id elit non mi porta gravida at eget metus.</p>
-            <ul>
-              <li><strong>Lorem ipsum dolor.</strong> Sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</li>
-              <li><strong>Consectetur adipiscing.</strong> Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</li>
-              <li><strong>Sed do eiusmod.</strong> Duis aute irure dolor in reprehenderit in voluptate velit esse.</li>
-            </ul>
-            <p><strong>Lorem ipsum dolor.</strong> Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Aenean lacinia bibendum nulla sed consectetur.</p>
-            <p><strong>Sit amet.</strong> Cras mattis consectetur purus sit amet fermentum. Maecenas faucibus mollis interdum, cras justo odio, dapibus ac facilisis in.</p>
-          </div>
-        </section>
-      </div>
-
-      <!-- TLDR: the problem, the solution and the outcome at a glance -->
-      <div class="tab-pane fade" id="tldr" role="tabpanel" aria-labelledby="tldr-tab" tabindex="0">
-        <!-- The Problem -->
-        <section class="row cs-section" aria-labelledby="tldr-problem">
-          <div class="col-12 col-lg-2"><h4 id="tldr-problem">The Problem</h4></div>
-          <div class="col-12 col-lg-10">
-            <p class="cs-emphasis"><em>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</em></p>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-          </div>
-        </section>
-
-        <!-- The Solution -->
-        <section class="row cs-section" aria-labelledby="tldr-solution">
-          <div class="col-12 col-lg-2"><h4 id="tldr-solution">The Solution</h4></div>
-          <div class="col-12 col-lg-10">
-            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur:</p>
-            <ul>
-              <li><strong>Lorem ipsum.</strong> Excepteur sint occaecat cupidatat non proident.</li>
-              <li><strong>Dolor sit amet.</strong> Sunt in culpa qui officia deserunt mollit anim id est laborum.</li>
-              <li><strong>Consectetur elit.</strong> Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</li>
-            </ul>
-          </div>
-        </section>
-
-        <!-- The Outcome -->
-        <section class="row cs-section" aria-labelledby="tldr-outcome">
-          <div class="col-12 col-lg-2"><h4 id="tldr-outcome">The Outcome</h4></div>
-          <div class="col-12 col-lg-10">
-            <div class="cs-callout d-flex flex-wrap align-items-center gap-3 mb-3">
-              <span class="stat">00%</span>
-              <span>Lorem ipsum dolor sit amet, consectetur adipiscing elit</span>
-            </div>
-            <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.</p>
-          </div>
-        </section>
-
-        <div class="text-center cs-section">
-          <button type="button" class="btn btn-berry btn-lg" data-show-tab="#full-tab">Read the Full Case Study<svg class="btn-arrow ms-2" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11M9.5 4l4 4-4 4"/></svg></button>
+      <div class="d-flex flex-wrap justify-content-center gap-4 mt-4 mb-0">
+        <div class="stat-item">
+          <span class="stat-circle" aria-hidden="true"><span class="stat">00%</span></span>
+          <span class="stat-label"><span class="visually-hidden">00% </span>Lorem ipsum</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-circle" aria-hidden="true"><span class="stat">00%</span></span>
+          <span class="stat-label"><span class="visually-hidden">00% </span>Dolor sit amet</span>
         </div>
       </div>
-    </div>
-    <a href="../projects.html" class="btn btn-outline-moss"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i> Back to Projects</a>
+    </section>
+
+    <!-- Before & After -->
+    <section class="cs-section" aria-labelledby="before-after">
+      <p class="cs-eyebrow fw-bold mb-1">What changed: Lorem Ipsum</p>
+      <h2 id="before-after" class="cs-headline mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit</h2>
+      <div class="row justify-content-center">
+        <figure class="col-12 col-lg-8 mb-0 reveal">
+          <div class="ba-slider">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&amp;fit=crop&amp;w=1600&amp;h=1200&amp;q=80" class="ba-img" alt="After: placeholder image">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&amp;fit=crop&amp;w=1600&amp;h=1200&amp;q=80" class="ba-img ba-before" alt="Before: placeholder image">
+            <span class="ba-label ba-label-before" aria-hidden="true">Before</span>
+            <span class="ba-label ba-label-after" aria-hidden="true">After</span>
+            <span class="ba-handle" aria-hidden="true"></span>
+            <input type="range" class="ba-range" min="0" max="100" value="50" aria-label="Before and after comparison: slide to reveal more of the before or after image">
+          </div>
+          <figcaption class="small mt-2 text-center">Lorem ipsum dolor sit amet: drag to compare</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Closing -->
+    <section class="row cs-section" aria-labelledby="closing">
+      <div class="col-12">
+        <p class="cs-eyebrow fw-bold mb-1">Conclusion</p>
+        <h2 id="closing" class="cs-headline">Lorem ipsum dolor sit amet</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+        <div class="row gy-3 mt-2">
+          <div class="col-12 col-md-4">
+            <h5 class="cs-emphasis mb-1">Lorem ipsum</h5>
+            <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+          <div class="col-12 col-md-4">
+            <h5 class="cs-emphasis mb-1">Dolor sit amet</h5>
+            <p class="mb-0">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+          </div>
+          <div class="col-12 col-md-4">
+            <h5 class="cs-emphasis mb-1">Consectetur elit</h5>
+            <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="d-flex flex-wrap justify-content-between align-items-center gap-3" aria-label="Case study navigation">
+      <a href="project3.html" class="btn btn-outline-moss"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i> Previous: Field Museum IA Redesign</a>
+      <a href="../projects.html" class="btn btn-outline-moss"><i class="bi bi-grid me-1" aria-hidden="true"></i> All Projects</a>
+    </nav>
   </main>
 
   <!-- Footer -->
@@ -556,25 +434,6 @@
     } else {
       reveals.forEach((el) => el.classList.add('is-visible'));
     }
-  </script>
-  <script>
-    // Case study tabs: a #tldr link opens the TLDR, the address follows the open
-    // tab, and the TLDR's button switches back to the full case study
-    const tldrTab = document.getElementById('tldr-tab');
-    if (location.hash === '#tldr') bootstrap.Tab.getOrCreateInstance(tldrTab).show();
-    document.querySelectorAll('.cs-tabs [data-bs-toggle="tab"]').forEach((tab) => {
-      tab.addEventListener('shown.bs.tab', () => {
-        history.replaceState(null, '', tab === tldrTab ? '#tldr' : location.pathname + location.search);
-        window.dispatchEvent(new Event('resize'));  // re-measure the before/after slider labels
-      });
-    });
-    document.querySelectorAll('[data-show-tab]').forEach((button) => {
-      button.addEventListener('click', () => {
-        bootstrap.Tab.getOrCreateInstance(document.querySelector(button.dataset.showTab)).show();
-        const smooth = !matchMedia('(prefers-reduced-motion: reduce)').matches;
-        document.querySelector('.cs-tabs').scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
-      });
-    });
   </script>
 </body>
 </html>

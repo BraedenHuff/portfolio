@@ -43,7 +43,7 @@
           <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="../aboutme.html">About Me</a></li>
           <li class="nav-item"><a class="nav-link active" aria-current="true" href="../projects.html">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="mailto:braedenmhuff@gmail.com">Contact<i class="bi bi-box-arrow-up-right ms-1 small" aria-hidden="true"></i><span class="visually-hidden"> (opens your email app)</span></a></li>
         </ul>
         <!-- Dark mode switch: right end of the navbar on lg, below the links in the phone menu -->
         <div class="theme-toggle-wrap">
@@ -62,13 +62,15 @@
   <main id="main" class="container-lg flex-grow-1 main-content case-study">
 
     <!-- Title -->
-    <header class="text-center mb-4 grow-in">
-      <h4 class="cs-eyebrow">Field Museum | Information Architecture Redesign</h4>
-      <h1 class="mx-auto" style="max-width: 900px;">Reorganizing the Field Museum&rsquo;s mobile menu around how visitors actually look for things.</h1>
+    <header class="row justify-content-center text-center mb-4 grow-in">
+      <div class="col-12 col-lg-10">
+        <p class="cs-eyebrow cs-eyebrow-lead">Field Museum | Information Architecture Redesign</p>
+        <h1 style="text-wrap: balance;">Reorganizing the Field Museum&rsquo;s mobile menu around how visitors actually look for things.</h1>
+      </div>
     </header>
 
     <div class="row justify-content-center cs-section grow-in grow-in-delay">
-      <div class="col-12 col-lg-8">
+      <div class="col-12 col-lg-10">
         <figure class="mb-0">
           <img src="../images/project3/hero-final-wireframes.jpg" class="cs-image" alt="Four mobile wireframes from the redesign: the home page, the new card-based menu, the expanded Visiting menu with Exhibitions highlighted, and the Exhibitions page">
           <figcaption class="small mt-2 text-center">Final wireframes for the redesigned mobile navigation (wireframes by Arjun Muthumani).</figcaption>
@@ -77,23 +79,21 @@
     </div>
 
     <!-- Overview -->
-    <section class="row cs-section" aria-labelledby="overview">
-      <div class="col-12 col-lg-2"><h4 id="overview">Project Overview</h4></div>
-      <div class="col-12 col-lg-10">
-        <p>As a three-person group project for HCI 457 (Information Architecture), we evaluated and redesigned the navigation of the Field Museum&rsquo;s mobile website. The museum draws over a million visitors a year, and its site is where they buy tickets, discover exhibits and learn about the museum&rsquo;s science. The top of the menu worked, but deeper levels were disorganized, inconsistently labeled and full of redundant links.</p>
-        <p>Over two rounds of card sorting and three rounds of tree testing, we rebuilt the menu from six mixed categories into five topic-based ones. Success finding research resources rose from 30% to 60% between tree test rounds, and finding exhibit information rose from 70% to 90%. We finished with a new sitemap and wireframes for the two tasks the site handled worst.</p>
+    <section class="row cs-glance" aria-labelledby="overview">
+      <div class="col-12 cs-label-col">
+        <h4 id="overview" aria-level="2">At A Glance</h4>
       </div>
-    </section>
-
-    <hr class="cs-divider cs-divider-tight">
-
-    <!-- Timeframe, Role & Tools -->
-    <div class="row cs-meta gy-4">
-      <div class="col-12 col-lg-4">
+      <div class="col-12 col-lg">
+        <p class="cs-lead">A three-person project for HCI 457 (Information Architecture): redesigning the Field Museum&rsquo;s mobile menu.</p>
+      </div>
+      <div class="w-100"></div>
+      <div class="col-12 cs-label-col order-3 order-lg-0 mt-4 mt-lg-0">
+        <div class="cs-meta">
+        <div class="mb-3">
         <p class="cs-emphasis mb-1"><em>Timeframe</em></p>
         <p>6 weeks</p>
-      </div>
-      <div class="col-12 col-lg-4">
+        </div>
+        <div class="mb-3">
         <p class="cs-emphasis mb-1"><em>My Role</em></p>
         <ul class="list-unstyled">
           <li>UX researcher on a team of 3</li>
@@ -101,425 +101,391 @@
           <li>Led all three tree tests</li>
           <li>Analyzed test results</li>
         </ul>
-      </div>
-      <div class="col-12 col-lg-4">
-        <p class="cs-emphasis mb-1"><em>Tools</em></p>
+        </div>
+        <div class="mb-3">
+        <p class="cs-emphasis mb-1"><em>Tools &amp; Frameworks</em></p>
         <ul class="list-unstyled">
           <li>UXtweak</li>
           <li>Spreadsheets</li>
           <li>Figma</li>
         </ul>
+        </div>
+        </div>
       </div>
-    </div>
-
-    <!-- Case study tabs: the full write-up, or a TLDR of the problem, solution and outcome -->
-    <ul class="nav cs-tabs" role="tablist">
-      <li class="nav-item" role="presentation">
-        <button class="nav-link active" id="full-tab" data-bs-toggle="tab" data-bs-target="#case-study-full" type="button" role="tab" aria-controls="case-study-full" aria-selected="true">Full Case Study</button>
-      </li>
-      <li class="nav-item" role="presentation">
-        <button class="nav-link" id="tldr-tab" data-bs-toggle="tab" data-bs-target="#tldr" type="button" role="tab" aria-controls="tldr" aria-selected="false">TLDR</button>
-      </li>
-    </ul>
-
-    <div class="tab-content">
-      <div class="tab-pane fade show active" id="case-study-full" role="tabpanel" aria-labelledby="full-tab" tabindex="0">
-        <!-- The Challenge -->
-        <section class="row cs-section" aria-labelledby="challenge">
-          <div class="col-12 col-lg-2"><h4 id="challenge">The Challenge</h4></div>
-          <div class="col-12 col-lg-10">
-            <p class="cs-emphasis"><em>Visitors couldn&rsquo;t predict where things lived once they went past the first level of the menu.</em></p>
-            <p>The hamburger menu mixed task-based labels (&ldquo;Buy Tickets,&rdquo; &ldquo;Become a Member&rdquo;) with topic-based ones (&ldquo;Visit,&rdquo; &ldquo;Our Science&rdquo;), so the same thing often appeared in two places. Labels like &ldquo;Learn&rdquo; and &ldquo;Our Science&rdquo; were vague, some submenus ran five levels deep, and many links led off to external sites.</p>
+      <div class="col-12 col-lg">
+        <div class="row gy-3">
+          <div class="col-12 col-md-4">
+            <h5 class="cs-emphasis mb-1">The Challenge</h5>
+            <p class="mb-0">Below the first menu level, visitors couldn&rsquo;t predict where things lived. Task and topic labels were mixed, and menus ran five levels deep.</p>
           </div>
-        </section>
-
-        <!-- Goals -->
-        <section class="row cs-section" aria-labelledby="goals">
-          <div class="col-12 col-lg-2"><h4 id="goals">Goals</h4></div>
-          <div class="col-12 col-lg-10">
-            <p>Simplify the mobile navigation so it follows information architecture principles and matches visitors&rsquo; mental models. We focused on the key tasks people come to the site for:</p>
-            <ul>
-              <li>Finding information about current exhibitions</li>
-              <li>Finding ticket and parking information, and buying tickets in advance</li>
-              <li>Finding information about museum events</li>
-            </ul>
+          <div class="col-12 col-md-4">
+            <h5 class="cs-emphasis mb-1">The Solution</h5>
+            <p class="mb-0">Two card sorts and three tree tests rebuilt six mixed categories into five topic-based ones.</p>
           </div>
-        </section>
-
-        <!-- Design Process -->
-        <section class="cs-section" aria-labelledby="process">
-          <h4 id="process" class="mb-4">My Design Process</h4>
-          <ol class="process-steps has-iterate reveal">
-            <li><span class="step"><i class="bi bi-compass step-icon" aria-hidden="true"></i>Explore</span></li>
-            <li><span class="step"><i class="bi bi-search step-icon" aria-hidden="true"></i>Research</span></li>
-            <li><span class="step"><i class="bi bi-lightbulb step-icon" aria-hidden="true"></i>Ideate</span></li>
-            <li>
-              <span class="step-wrap">
-                <span class="step"><i class="bi bi-clipboard-check step-icon" aria-hidden="true"></i>Test</span>
-                <span class="iterate-loop">Iterate <span class="iterate-arc" aria-hidden="true"></span></span>
-              </span>
-            </li>
-            <li>
-              <span class="step-wrap">
-                <span class="step"><i class="bi bi-vector-pen step-icon" aria-hidden="true"></i>Implement</span>
-                <span class="iterate-loop">Iterate <span class="iterate-arc" aria-hidden="true"></span></span>
-              </span>
-            </li>
-          </ol>
-        </section>
-
-        <!-- Methods -->
-        <section class="cs-section" aria-labelledby="methods">
-          <h4 id="methods" class="mb-4">Methods</h4>
-          <ol class="process-steps reveal">
-            <li><span class="step">Content Inventory</span></li>
-            <li><span class="step">Heuristic Analysis</span></li>
-            <li><span class="step">Card Sorting</span></li>
-            <li class="iterate-next">
-              <span class="step">Tree Testing</span>
-              <span class="iterate-connector"><span class="iterate-arrows" aria-hidden="true">&#8644;</span>Iterate</span>
-            </li>
-            <li><span class="step">Sitemap &amp; Wireframes</span></li>
-          </ol>
-        </section>
-
-        <!-- Research -->
-        <section class="cs-section" aria-labelledby="research">
-          <h2 id="research">Research</h2>
-
-          <div class="row cs-section gy-4 align-items-center">
-            <div class="col-12 col-lg-6">
-              <h3>Content Inventory</h3>
-              <p>We started by cataloging every link in the mobile menu to see the scope of what needed to change. The menu split into six areas: Visit, Learn, Events, Our Science, Get Involved and About. Three problems stood out: mixed action- and topic-based labels, vague names, and redundant content, with nearly every page repeating links or adding its own navigation bar.</p>
-              <p>Because the site was so deep, we scoped the redesign to level 3 of the navigation (level 4 where needed) and left out external pages and duplicates.</p>
-            </div>
-            <div class="col-12 col-lg-6">
-              <figure class="mb-0">
-                <img src="../images/project3/content-inventory.jpg" class="cs-image reveal" alt="Excerpt of the content inventory spreadsheet listing each menu item with its URL, type and notes, color-coded by menu section">
-                <figcaption class="small mt-2">Excerpt of the content inventory, color-coded by menu section.</figcaption>
-              </figure>
-            </div>
+          <div class="col-12 col-md-4">
+            <h5 class="cs-emphasis mb-1">The Outcome</h5>
+            <p class="mb-0">Finding research resources rose from 3 in 10 to 6 in 10 (task reworded), and exhibit information from 7 to 9 in 10.</p>
           </div>
+        </div>
+      </div>
+    </section>
 
-          <div class="row cs-section gy-4 align-items-center">
-            <div class="col-12 col-lg-6 order-lg-last">
-              <h3>Heuristic Analysis</h3>
-              <p>Each of us scored two key tasks against six heuristics, then we averaged our ratings. Buying a ticket scored lowest. The site didn&rsquo;t explain the different ticket types or show which step of checkout you were on, and the only way back was the browser&rsquo;s back button, which erased your selections. Exhibition info was clearer, but cards looked too much like buttons and nothing showed which exhibits cost extra.</p>
-            </div>
-            <div class="col-12 col-lg-6">
-              <div class="table-responsive reveal">
-                <table class="table mb-0">
-                  <caption class="small">Average heuristic scores across three evaluators</caption>
-                  <thead>
-                    <tr><th scope="col">Task</th><th scope="col">Average score</th><th scope="col">Biggest issue</th></tr>
-                  </thead>
-                  <tbody>
-                    <tr><td>Purchasing a ticket</td><td>3.0</td><td>Didn&rsquo;t support users&rsquo; mental model; unclear ticket types and no sense of progress</td></tr>
-                    <tr><td>Finding current exhibitions</td><td>3.7</td><td>Cards hard to tell from buttons; no cue for exhibits that cost extra</td></tr>
-                    <tr><td><strong>Both tasks</strong></td><td><strong>3.35</strong></td><td>Strong on visual consistency and recognition</td></tr>
-                  </tbody>
-                </table>
+    <hr class="cs-divider">
+
+    <!-- Design Process -->
+    <section class="row cs-section" aria-labelledby="process">
+      <div class="col-12 cs-label-col"><h4 id="process" aria-level="2">My Design Process</h4></div>
+      <div class="col-12 col-lg">
+        <ol class="process-steps has-iterate icon-circles reveal mb-0" aria-labelledby="process">
+          <li><span class="step"><i class="bi bi-compass step-icon" aria-hidden="true"></i>Explore</span></li>
+          <li><span class="step"><i class="bi bi-search step-icon" aria-hidden="true"></i>Research</span></li>
+          <li><span class="step"><i class="bi bi-lightbulb step-icon" aria-hidden="true"></i>Ideate</span></li>
+          <li>
+            <span class="step-wrap">
+              <span class="step"><i class="bi bi-clipboard-check step-icon" aria-hidden="true"></i>Test</span>
+              <span class="iterate-loop">Iterate <span class="iterate-arc" aria-hidden="true"></span></span>
+            </span>
+          </li>
+          <li>
+            <span class="step-wrap">
+              <span class="step"><i class="bi bi-vector-pen step-icon" aria-hidden="true"></i>Implement</span>
+              <span class="iterate-loop">Iterate <span class="iterate-arc" aria-hidden="true"></span></span>
+            </span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Goals -->
+    <section class="row cs-section" aria-labelledby="goals">
+      <div class="col-12 cs-label-col"><h4 id="goals" aria-level="2">Goals</h4></div>
+      <div class="col-12 col-lg">
+        <p>Simplify the mobile navigation around three key tasks:</p>
+
+        <ul class="row g-3 list-unstyled mb-0">
+          <li class="col-12 col-md-4">
+            <div class="card goal-card h-100">
+              <div class="card-body">
+                <p class="goal-title fs-5 mb-0">Find current exhibitions</p>
               </div>
             </div>
-          </div>
-
-          <!-- Personas -->
-          <h3>Personas</h3>
-          <p>The museum serves families, teens and adults, so we wrote two personas that cover distinct ends of that audience and used them to write our test tasks (personas by Brendon Keo).</p>
-          <div class="row g-4 mt-1">
-            <div class="col-12 col-lg-4">
-              <div class="card lit-card h-100">
-                <div class="card-body">
-                  <p class="cs-emphasis mb-2"><em>Lidia, 37, parent</em></p>
-                  <p class="mb-0">A social worker from Oak Park with three kids. She has a few hours to spare and wants to see every current exhibit her family might enjoy, even if some cost extra.</p>
-                </div>
+          </li>
+          <li class="col-12 col-md-4">
+            <div class="card goal-card h-100">
+              <div class="card-body">
+                <p class="goal-title fs-5 mb-0">Find ticket and parking information, and buy tickets</p>
               </div>
             </div>
-            <div class="col-12 col-lg-4">
-              <div class="card lit-card h-100">
-                <div class="card-body">
-                  <p class="cs-emphasis mb-2"><em>Kyle, 19, student</em></p>
-                  <p class="mb-0">An anthropology student at UIC writing a paper on ancient Egyptian culture. He cares less about the exhibit and more about the research the museum has published.</p>
-                </div>
+          </li>
+          <li class="col-12 col-md-4">
+            <div class="card goal-card h-100">
+              <div class="card-body">
+                <p class="goal-title fs-5 mb-0">Find museum events</p>
               </div>
             </div>
-            <div class="col-12 col-lg-4">
-              <div class="card lit-card h-100">
-                <div class="card-body">
-                  <p class="cs-emphasis mb-2"><em>Who we tested with</em></p>
-                  <p class="mb-0">Chicago locals aged 18 to 30 who don&rsquo;t know the exhibits well, tourists planning a visit, and college students interested in history.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-        <!-- Card Sorting -->
-        <section class="cs-section" aria-labelledby="card-sort">
-          <h2 id="card-sort">Card Sorting</h2>
-          <p>We ran closed card sorts to see whether visitors understood our simplified categories and renamed cards. I ran the pilot; Brendon ran the two full rounds.</p>
+    <!-- Methods -->
+    <section class="row cs-section cs-methods" aria-labelledby="methods">
+      <div class="col-12 cs-label-col"><h4 id="methods" aria-level="2">Methods</h4></div>
+      <div class="col-12 col-lg">
+        <ol class="process-steps reveal">
+          <li><span class="step">Content Inventory</span></li>
+          <li><span class="step">Heuristic Analysis</span></li>
+          <li><span class="step">Card Sorting</span></li>
+          <li class="iterate-next">
+            <span class="step">Tree Testing</span>
+            <span class="iterate-connector"><span class="iterate-arrows" aria-hidden="true">&#8644;</span>Iterate</span>
+          </li>
+          <li><span class="step">Sitemap &amp; Wireframes</span></li>
+        </ol>
+      </div>
+    </section>
 
-          <div class="row mt-4 mb-4">
-            <div class="col-12 col-lg-2"><h4>Rounds</h4></div>
-            <div class="col-12 col-lg-10">
-              <ul>
-                <li><strong>Pilot:</strong> 8 categories, 34 cards, based on the site&rsquo;s existing menu.</li>
-                <li><strong>Round 1:</strong> 11 participants, 7 categories, 35 cards.</li>
-                <li><strong>Round 2:</strong> 12 participants, 7 categories, 35 cards.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="row">
-            <div class="col-12 col-lg-2"><h4>What We Found</h4></div>
-            <div class="col-12 col-lg-10">
-              <ul>
-                <li><strong>Pilot:</strong> Task-based categories made sorting harder. The participant wanted &ldquo;Buy Tickets&rdquo; inside Visit, and couldn&rsquo;t tell what &ldquo;Our Science&rdquo; or &ldquo;Learn&rdquo; meant. We switched to topic-based labels, kept Tickets and Membership as utility links too, and added an &ldquo;I don&rsquo;t know&rdquo; option.</li>
-                <li><strong>Round 1:</strong> Our new name &ldquo;Behind the Scenes&rdquo; got confused with &ldquo;About Us,&rdquo; and &ldquo;Special Events&rdquo; didn&rsquo;t match expectations. We changed back to &ldquo;Our Science,&rdquo; renamed events to &ldquo;Programs &amp; Events,&rdquo; and made cards more descriptive (&ldquo;Programs for Kids and Families&rdquo;).</li>
-                <li><strong>Round 2:</strong> Confusion dropped for Our Science, Programs &amp; Events and nearly every learning card. Seven cards stayed ambiguous, including Press Room, Library, Accessibility and Exhibitions.</li>
-              </ul>
-              <div class="cs-callout">
-                <p class="mb-0"><strong>Research &rarr; Design:</strong> We placed the seven ambiguous cards where they fit best, then checked those choices directly in tree testing instead of guessing.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- Tree Testing Round 1 -->
-        <section class="cs-section" aria-labelledby="ut1">
-          <h2 id="ut1">Tree Testing: Pilot and Round 1</h2>
-
-          <div class="row mb-3">
-            <div class="col-12 col-lg-2"><h4>Scenarios</h4></div>
-            <div class="col-12 col-lg-10">
-              <p>I ran three tree tests in total with 23 participants: a pilot with 3 and two rounds of 10. Each task was a short scenario built from our personas.</p>
-              <ul class="list-unstyled">
-                <li class="mb-3"><strong>Task 1:</strong> A friend recommended a new exhibit. Where would you go to find information about exhibits?</li>
-                <li class="mb-3"><strong>Task 2:</strong> You&rsquo;re worried about parking during your visit. Where would you find parking information?</li>
-                <li><strong>Task 3:</strong> You&rsquo;re a college student researching ancient Egyptian culture. Where would you go to find the museum&rsquo;s resources?</li>
-              </ul>
-            </div>
-          </div>
-          <div class="row mb-3">
-            <div class="col-12 col-lg-2"><h4>Metrics Tracked</h4></div>
-            <div class="col-12 col-lg-10">
-              <ul>
-                <li>Task success rate</li>
-                <li>Direct vs. indirect success (whether people backtracked first)</li>
-                <li>First category clicked and the paths people took</li>
-              </ul>
-            </div>
-          </div>
-          <div class="row mb-3">
-            <div class="col-12 col-lg-2"><h4>Success Criteria</h4></div>
-            <div class="col-12 col-lg-10">
-              <p>Participants end on the correct menu item, ideally directly. A low rate, or a high rate reached only after backtracking, flagged a category to rename or move.</p>
-            </div>
-          </div>
-          <div class="row">
-            <div class="col-12 col-lg-2"><h4>Results</h4></div>
-            <div class="col-12 col-lg-10">
-              <p>The pilot exposed problems with both the tree and the tasks. Splitting exhibitions into &ldquo;included&rdquo; and &ldquo;ticketed&rdquo; confused people, and parking had no clear home, so we made one Exhibitions card and a distinct Parking card.</p>
-              <p>In Round 1, parking hit 100% and exhibits reached 70%, but only 30% of participants found the ancient Egypt research. Many of them looked under &ldquo;Learning&rdquo; first instead of &ldquo;Our Science.&rdquo;</p>
-              <figure class="my-4">
-                <img src="../images/project3/tree-test-r1-results.jpg" class="cs-image reveal" alt="Round 1 tree test results chart showing direct and indirect success and failure for three tasks, with Task 3 mostly failures">
-                <figcaption class="small mt-2">Round 1 results (run as two versions, 1.0 and 1.2, after a participant limit split the round).</figcaption>
-              </figure>
-              <div class="cs-callout">
-                <p class="mb-0"><strong>What we changed:</strong> We moved Exhibitions up in Visit, renamed &ldquo;Plan Visit&rdquo; to &ldquo;Plan&rdquo; and &ldquo;Research &amp; Collections&rdquo; to &ldquo;Research,&rdquo; and added Research inside Learning as well. We also removed &ldquo;Get Involved&rdquo; and redistributed its cards. Parking was solved, so we replaced that task with one about resources for young learners.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- Before / after slider -->
-        <div class="row justify-content-center cs-section">
-          <figure class="col-12 col-lg-8 mb-0 reveal">
-            <div class="ba-slider">
-              <img src="../images/project3/slider-final-menu.jpg" class="ba-img" alt="After: final wireframes of the home page, card-based menu and expanded Visit menu with Tickets highlighted in blue">
-              <img src="../images/project3/slider-draft-menu.jpg" class="ba-img ba-before" alt="Before: draft wireframes of the home page, a plain black-button menu with Get Involved, and the expanded Visit menu">
-              <span class="ba-label ba-label-before" aria-hidden="true">Draft</span>
-              <span class="ba-label ba-label-after" aria-hidden="true">Final</span>
-              <span class="ba-handle" aria-hidden="true"></span>
-              <input type="range" class="ba-range" min="0" max="100" value="50" aria-label="Draft and final menu comparison: slide to reveal more of the draft or final wireframes">
-            </div>
-            <figcaption class="small mt-2 text-center">The menu, from draft to final wireframe: drag to compare</figcaption>
+    <!-- Research -->
+    <section class="cs-section" aria-labelledby="research">
+      <div class="row cs-section gy-4 align-items-center">
+        <div class="col-12 col-lg-6">
+          <p class="cs-eyebrow fw-bold mb-1">Research: Content Inventory</p>
+          <h2 id="research" class="cs-headline">Six menu areas, mixed labels, repeated links</h2>
+          <p>We catalogued every mobile menu link, then scoped the redesign to level 3 of the navigation (level 4 where needed).</p>
+        </div>
+        <div class="col-12 col-lg-6">
+          <figure class="mb-0">
+            <img width="1400" height="1216" loading="lazy" src="../images/project3/content-inventory.jpg" class="cs-image reveal" alt="Excerpt of the content inventory spreadsheet listing each menu item with its URL, type and notes, color-coded by menu section">
+            <figcaption class="small mt-2 text-center">The inventory, color-coded by menu section</figcaption>
           </figure>
         </div>
-
-        <!-- Tree Testing Round 2 -->
-        <section class="cs-section" aria-labelledby="ut2">
-          <h2 id="ut2">Tree Testing: Round 2</h2>
-
-          <div class="row mb-3">
-            <div class="col-12 col-lg-2"><h4>Scenarios</h4></div>
-            <div class="col-12 col-lg-10">
-              <p>Ten participants completed the revised tree. We kept the exhibit task, reworded the research task to ask about &ldquo;how ancient Egyptians lived,&rdquo; and added a new task: a parent looking for learning resources for their 5-year-old.</p>
-            </div>
-          </div>
-          <div class="row mb-3">
-            <div class="col-12 col-lg-2"><h4>Metrics Tracked</h4></div>
-            <div class="col-12 col-lg-10">
-              <ul>
-                <li>Task success rate, compared with Round 1</li>
-                <li>Direct vs. indirect success</li>
-                <li>Post-test comments on what was hard to find</li>
-              </ul>
-            </div>
-          </div>
-          <div class="row mb-3">
-            <div class="col-12 col-lg-2"><h4>Success Criteria</h4></div>
-            <div class="col-12 col-lg-10">
-              <p>Higher success on the tasks that struggled in Round 1, especially research, without hurting the tasks that already worked.</p>
-            </div>
-          </div>
-          <div class="row">
-            <div class="col-12 col-lg-2"><h4>Results</h4></div>
-            <div class="col-12 col-lg-10">
-              <div class="cs-callout d-flex flex-wrap align-items-center gap-3 mb-3">
-                <span class="stat">30% &rarr; 60%</span>
-                <span>Success finding research resources, Round 1 to Round 2</span>
-              </div>
-              <div class="table-responsive mb-3">
-                <table class="table">
-                  <caption class="small">Tree test success rates by round</caption>
-                  <thead>
-                    <tr><th scope="col">Task</th><th scope="col">Pilot (3)</th><th scope="col">Round 1 (10)</th><th scope="col">Round 2 (10)</th></tr>
-                  </thead>
-                  <tbody>
-                    <tr><td>Find information on a current exhibit</td><td>66.7%</td><td>70%</td><td>90%</td></tr>
-                    <tr><td>Find where to park</td><td>33.3%</td><td>100%</td><td>Retired</td></tr>
-                    <tr><td>Find detailed resources for research</td><td>33.3%</td><td>30%</td><td>60%</td></tr>
-                    <tr><td>Find resources for a specific age group</td><td>&mdash;</td><td>&mdash;</td><td>90%</td></tr>
-                  </tbody>
-                </table>
-              </div>
-              <p>All four direct successes on the research task went through Learning &rarr; Research, which confirmed that placing Research in both categories was right. Three of the four failures still chose a reasonable way to learn about ancient Egypt, such as Exhibitions, and comments showed the task wording was still unclear.</p>
-              <figure class="my-4">
-                <img src="../images/project3/tree-test-r2-results.jpg" class="cs-image reveal" alt="Round 2 tree test results chart: Task 1 and Task 2 at 90% success, Task 3 at 60% success">
-                <figcaption class="small mt-2">Round 2 results. The age-group task appears as Task 2 because the parking task was retired.</figcaption>
-              </figure>
-            </div>
-          </div>
-        </section>
-
-        <!-- Sitemap (prototype-style embed) -->
-        <section class="cs-section" aria-labelledby="sitemap">
-          <h2 id="sitemap" class="mb-3">The Final Sitemap</h2>
-          <p>After the second tree test, we sorted cards and categories by what both studies showed and used the names that tested best. Where the data stayed ambiguous, we used our best judgment. The final menu has five topic-based categories: Visiting, Learning, Programs &amp; Events, Research &amp; Science, and About the Field. We removed action-based labels, the &ldquo;Get Involved&rdquo; category and redundant content, and listed Research under both Learning and Research &amp; Science because participants expected it in both (sitemap by Brendon Keo).</p>
-          <div class="reveal">
-            <a href="../images/project3/final-sitemap.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size sitemap in a new tab">
-              <img src="../images/project3/final-sitemap.jpg" class="cs-image" alt="Field Museum mobile sitemap: Home branches into Visiting, Learning, Programs and Events, Research and Science, and About the Field, each with its subpages">
-            </a>
-          </div>
-          <p class="small mt-2 text-center">Select the sitemap to open it full size.</p>
-        </section>
-
-        <!-- Wireframes -->
-        <section class="row justify-content-center cs-section gy-4" aria-labelledby="lofi">
-          <div class="col-12">
-            <h2 id="lofi">Wireframes</h2>
-            <p>Arjun turned the sitemap into mobile wireframes for the two tasks that scored worst. Menu items became cards that turn blue when selected, so visitors get immediate feedback. The Exhibitions page highlights the featured exhibit first, then lists all current exhibitions with independent tag filters that can be combined.</p>
-          </div>
-          <div class="col-12">
-            <div class="row row-cols-2 row-cols-md-5 g-3 justify-content-center wireframe-grid">
-              <div class="col">
-                <img src="../images/project3/wf-final-home.jpg" class="wireframe reveal" alt="Home page wireframe with the menu button highlighted">
-              </div>
-              <div class="col">
-                <img src="../images/project3/wf-final-menu.jpg" class="wireframe reveal" alt="Menu wireframe with five category cards">
-              </div>
-              <div class="col">
-                <img src="../images/project3/wf-final-visit.jpg" class="wireframe reveal" alt="Expanded Visit menu wireframe with Tickets selected in blue">
-              </div>
-              <div class="col">
-                <img src="../images/project3/wf-final-visiting-exhibitions.jpg" class="wireframe reveal" alt="Expanded Visiting menu wireframe with Exhibitions selected in blue">
-              </div>
-              <div class="col">
-                <img src="../images/project3/wf-final-exhibitions.jpg" class="wireframe reveal" alt="Exhibitions page wireframe with a featured main exhibit card, filters, and a list of current exhibitions">
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- Before & After -->
-        <section class="cs-section" aria-labelledby="before-after">
-          <h2 id="before-after">Before and After</h2>
-          <p>On the live site, buying tickets meant moving through several disconnected pages and relying on the browser&rsquo;s back button, which often lost your choices. The redesign puts every ticket step on one scrollable page: ticket type, date, quantity, add-ons, then review and payment.</p>
-          <div class="row g-4 justify-content-center">
-            <div class="col-6 col-md-3">
-              <figure>
-                <img src="../images/project3/draft-tickets.jpg" class="cs-image reveal" alt="Draft wireframe of the single-page ticket flow with plain sections for ticket type, date, quantity, add-ons and review">
-                <figcaption class="small mt-2">Draft: the first single-page ticket flow.</figcaption>
-              </figure>
-            </div>
-            <div class="col-6 col-md-3">
-              <figure>
-                <img src="../images/project3/final-tickets.jpg" class="cs-image reveal" alt="Final wireframe of the ticket page with step sections for ticket type, a calendar, a quantity counter, priced add-ons, and review and payment">
-                <figcaption class="small mt-2">Final: clear step sections with a calendar, counters and priced add-ons.</figcaption>
-              </figure>
-            </div>
-          </div>
-        </section>
-
-        <!-- Closing -->
-        <section class="row cs-section" aria-labelledby="closing">
-          <div class="col-12 text-center"><h4 id="closing">Closing / Future Work</h4></div>
-          <div class="col-12">
-            <p>The biggest lesson was that labels carry the architecture. Most of our gains came from renaming and regrouping, not adding anything new, and every rename was checked with real participants before it stuck.</p>
-            <ul>
-              <li><strong>Mixed navigation confuses people.</strong> Combining task-based and topic-based labels left visitors unsure what a menu item contained.</li>
-              <li><strong>Depth goes unused.</strong> Navigation past level 4 was rarely used; that content might be better as a separate site.</li>
-              <li><strong>One screen beats many.</strong> People preferred information on a single screen over sub-sections spread across pages, which shaped the ticket and exhibition designs.</li>
-            </ul>
-            <p><strong>What I&rsquo;d do differently.</strong> Word the tree test prompts more clearly from the start, since the research task&rsquo;s wording muddied two rounds of results. And address the mixed navigation labels right after the content inventory instead of waiting for card sorting to surface them.</p>
-            <p><strong>Next steps.</strong> Give the Research &amp; Science category more focus, run first-click testing and test an interactive prototype, and recruit audiences beyond our two personas.</p>
-          </div>
-        </section>
       </div>
 
-      <!-- TLDR: the problem, the solution and the outcome at a glance -->
-      <div class="tab-pane fade" id="tldr" role="tabpanel" aria-labelledby="tldr-tab" tabindex="0">
-        <!-- The Problem -->
-        <section class="row cs-section" aria-labelledby="tldr-problem">
-          <div class="col-12 col-lg-2"><h4 id="tldr-problem">The Problem</h4></div>
-          <div class="col-12 col-lg-10">
-            <p class="cs-emphasis"><em>Visitors couldn&rsquo;t predict where things lived once they went past the first level of the menu.</em></p>
-            <p>The Field Museum&rsquo;s mobile menu mixed task-based labels (&ldquo;Buy Tickets&rdquo;) with topic-based ones (&ldquo;Visit&rdquo;), so the same thing often appeared in two places. Labels like &ldquo;Learn&rdquo; and &ldquo;Our Science&rdquo; were vague, and some submenus ran five levels deep.</p>
+      <div class="row cs-section gy-4 align-items-center">
+        <div class="col-12 col-lg-6 order-lg-last">
+          <p class="cs-eyebrow fw-bold mb-1">Research: Heuristic Analysis</p>
+          <h2 class="cs-headline">Buying a ticket scored lowest</h2>
+        </div>
+        <div class="col-12 col-lg-6">
+          <div class="table-responsive reveal">
+            <table class="table mb-0">
+              <caption class="small">Average heuristic scores across three evaluators</caption>
+              <thead>
+                <tr><th scope="col">Task</th><th scope="col">Average score</th><th scope="col">Biggest issue</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Purchasing a ticket</td><td>3.0</td><td>Unclear ticket types; no sense of progress</td></tr>
+                <tr><td>Finding current exhibitions</td><td>3.7</td><td>Cards look like buttons; no cue for extra-cost exhibits</td></tr>
+              </tbody>
+            </table>
           </div>
-        </section>
-
-        <!-- The Solution -->
-        <section class="row cs-section" aria-labelledby="tldr-solution">
-          <div class="col-12 col-lg-2"><h4 id="tldr-solution">The Solution</h4></div>
-          <div class="col-12 col-lg-10">
-            <p>Over two rounds of card sorting and three rounds of tree testing, our team of three rebuilt the menu from six mixed categories into five topic-based ones: Visiting, Learning, Programs &amp; Events, Research &amp; Science, and About the Field.</p>
-            <ul>
-              <li><strong>Every rename was tested</strong> with participants before it stuck.</li>
-              <li><strong>Research appears in two places</strong>, under Learning and Research &amp; Science, because participants expected it in both.</li>
-              <li><strong>Wireframes for the worst tasks</strong> turned menu items into cards with clear selection feedback, and put every ticket step on one scrollable page.</li>
-            </ul>
-          </div>
-        </section>
-
-        <!-- The Outcome -->
-        <section class="row cs-section" aria-labelledby="tldr-outcome">
-          <div class="col-12 col-lg-2"><h4 id="tldr-outcome">The Outcome</h4></div>
-          <div class="col-12 col-lg-10">
-            <div class="cs-callout d-flex flex-wrap align-items-center gap-3 mb-3">
-              <span class="stat">30% &rarr; 60%</span>
-              <span>Success finding research resources, Round 1 to Round 2</span>
-            </div>
-            <p>Finding exhibit information also rose from 70% to 90%. Most of the gains came from renaming and regrouping, not adding anything new. Next steps are first-click testing, an interactive prototype and testing with audiences beyond our two personas.</p>
-          </div>
-        </section>
-
-        <div class="text-center cs-section">
-          <button type="button" class="btn btn-berry btn-lg" data-show-tab="#full-tab">Read the Full Case Study<svg class="btn-arrow ms-2" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11M9.5 4l4 4-4 4"/></svg></button>
         </div>
       </div>
-    </div>
-    <a href="../projects.html" class="btn btn-outline-moss"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i> Back to Projects</a>
+
+      <p class="cs-eyebrow fw-bold mb-1">Research: Personas</p>
+      <h2 class="cs-headline">Two personas shaped our test tasks</h2>
+      <p>Personas by Brendon Keo.</p>
+      <div class="row g-3 my-3">
+        <div class="col-12 col-lg-4">
+          <div class="card lit-card h-100">
+            <div class="card-body">
+              <h3 class="fs-5">Lidia, 37, parent</h3>
+              <p class="mb-0">Wants to see every current exhibit her family might enjoy, even those that cost extra.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4">
+          <div class="card lit-card h-100">
+            <div class="card-body">
+              <h3 class="fs-5">Kyle, 19, student</h3>
+              <p class="mb-0">Researching ancient Egyptian culture; wants the museum&rsquo;s published research.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4">
+          <div class="card lit-card h-100">
+            <div class="card-body">
+              <h3 class="fs-5">Who we tested</h3>
+              <p class="mb-0">Chicago locals aged 18 to 30, tourists and college students.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Card Sorting -->
+    <section class="cs-section" aria-labelledby="card-sort">
+      <p class="cs-eyebrow fw-bold mb-1">Card Sorting</p>
+      <h2 id="card-sort" class="cs-headline">Topic-based labels made sorting easier</h2>
+      <p>I ran the pilot; Brendon ran two rounds with 11 and 12 participants.</p>
+      <div class="row g-3 my-3">
+        <div class="col-12 col-lg-4">
+          <div class="card lit-card h-100">
+            <div class="card-body">
+              <h3 class="fs-5">Pilot</h3>
+              <p class="mb-0">Task-based labels confused the participant, so we switched to topic-based ones and added an &ldquo;I don&rsquo;t know&rdquo; option.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4">
+          <div class="card lit-card h-100">
+            <div class="card-body">
+              <h3 class="fs-5">Round 1</h3>
+              <p class="mb-0">&ldquo;Behind the Scenes&rdquo; read as &ldquo;About Us,&rdquo; so we restored &ldquo;Our Science&rdquo; and renamed events &ldquo;Programs &amp; Events.&rdquo;</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4">
+          <div class="card lit-card h-100">
+            <div class="card-body">
+              <h3 class="fs-5">Round 2</h3>
+              <p class="mb-0">Confusion dropped. Seven cards stayed ambiguous, including Press Room, Library, Accessibility and Exhibitions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cs-callout">
+        <p class="mb-0"><strong>Research &rarr; Design:</strong> Check the seven ambiguous cards in tree testing instead of guessing</p>
+      </div>
+    </section>
+
+    <!-- Tree Testing Round 1 -->
+    <section class="cs-section" aria-labelledby="ut1">
+      <p class="cs-eyebrow fw-bold mb-1">Tree Testing</p>
+      <h2 id="ut1" class="cs-headline">Everyone found parking; only 3 in 10 found research</h2>
+      <p>23 participants took three tests: a pilot of 3, then two rounds of 10. Many looked under &ldquo;Learning&rdquo; before &ldquo;Our Science.&rdquo;</p>
+
+      <figure class="my-4">
+        <img width="1400" height="681" loading="lazy" src="../images/project3/tree-test-r1-results.jpg" class="cs-image reveal" alt="Round 1 tree test results chart showing direct and indirect success and failure for three tasks, with Task 3 mostly failures">
+        <figcaption class="small mt-2 text-center">Round 1: parking 100%, exhibits 70%, research 30% (run as versions 1.0 and 1.2)</figcaption>
+      </figure>
+
+      <div class="cs-callout">
+        <p class="mb-0"><strong>What we changed:</strong> Research now also sits under Learning, Exhibitions moved up in Visit, and &ldquo;Get Involved&rdquo; was removed and redistributed. The solved parking task became one about young learners.</p>
+      </div>
+
+      <details>
+        <summary class="cs-emphasis mb-3">Test details</summary>
+        <div class="row mb-3">
+          <div class="col-12 cs-label-col"><h3 class="fs-5">Scenarios</h3></div>
+          <div class="col-12 col-lg">
+            <ul class="list-unstyled">
+              <li class="mb-2"><strong>Task 1:</strong> Where would you find information about exhibits?</li>
+              <li class="mb-2"><strong>Task 2:</strong> Where would you find parking information?</li>
+              <li><strong>Task 3:</strong> As a college student researching ancient Egypt, where would you find the museum&rsquo;s resources?</li>
+            </ul>
+          </div>
+        </div>
+        <div class="row mb-3">
+          <div class="col-12 cs-label-col"><h3 class="fs-5">Metrics &amp; Criteria</h3></div>
+          <div class="col-12 col-lg">
+            <p>Success rate, direct vs. indirect success and first clicks. Success: ending on the correct item, ideally without backtracking.</p>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- What changed -->
+    <section class="cs-section" aria-labelledby="before-after">
+      <p class="cs-eyebrow fw-bold mb-1">What changed: Menu</p>
+      <h2 id="before-after" class="cs-headline mb-4">A plain draft became cards that give clear selection feedback</h2>
+      <div class="row justify-content-center">
+        <figure class="col-12 col-lg-8 mb-0 reveal">
+          <div class="ba-slider">
+            <img src="../images/project3/slider-final-menu.jpg" class="ba-img" alt="After: final wireframes of the home page, card-based menu and expanded Visit menu with Tickets highlighted in blue">
+            <img src="../images/project3/slider-draft-menu.jpg" class="ba-img ba-before" alt="Before: draft wireframes of the home page, a plain black-button menu with Get Involved, and the expanded Visit menu">
+            <span class="ba-label ba-label-before" aria-hidden="true">Draft</span>
+            <span class="ba-label ba-label-after" aria-hidden="true">Final</span>
+            <span class="ba-handle" aria-hidden="true"></span>
+            <input type="range" class="ba-range" min="0" max="100" value="50" aria-label="Draft and final menu comparison: slide to reveal more of the draft or final wireframes">
+          </div>
+          <figcaption class="small mt-2 text-center">Draft to final menu: drag to compare</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Tree Testing Round 2 -->
+    <section class="cs-section" aria-labelledby="ut2">
+      <p class="cs-eyebrow fw-bold mb-1">Tree Testing</p>
+      <h2 id="ut2" class="cs-headline">Research success rose from 3 in 10 to 6 in 10</h2>
+      <p>Ten participants tested the revised tree. The research task was also reworded.</p>
+
+      <div class="table-responsive">
+        <table class="table my-4">
+          <caption class="small">Tree test success rates by round</caption>
+          <thead>
+            <tr><th scope="col">Task</th><th scope="col">Pilot (3)</th><th scope="col">Round 1 (10)</th><th scope="col">Round 2 (10)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Current exhibit information</td><td>66.7%</td><td>70%</td><td>90%</td></tr>
+            <tr><td>Where to park</td><td>33.3%</td><td>100%</td><td>Retired</td></tr>
+            <tr><td>Research resources</td><td>33.3%</td><td>30%</td><td>60%</td></tr>
+            <tr><td>Resources for an age group</td><td>&mdash;</td><td>&mdash;</td><td>90%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>All four direct research successes went through Learning &rarr; Research, confirming Research belongs in both places.</p>
+
+      <div class="d-flex flex-wrap justify-content-center gap-4 mt-4 mb-0">
+        <div class="stat-item">
+          <span class="stat-circle" aria-hidden="true"><span class="stat" data-count-to="60" data-suffix="%">60%</span></span>
+          <span class="stat-label"><span class="visually-hidden">60% </span>Found research resources, up from 30%</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-circle" aria-hidden="true"><span class="stat" data-count-to="90" data-suffix="%">90%</span></span>
+          <span class="stat-label"><span class="visually-hidden">90% </span>Found exhibit information, up from 70%</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sitemap -->
+    <section class="cs-section" aria-labelledby="sitemap">
+      <p class="cs-eyebrow fw-bold mb-1">Final Sitemap</p>
+      <h2 id="sitemap" class="cs-headline">Six mixed categories became five topic-based ones</h2>
+      <p>Research appears twice because participants looked in both places. Sitemap by Brendon Keo.</p>
+      <div class="reveal">
+        <a href="../images/project3/final-sitemap.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size sitemap in a new tab">
+          <img width="2400" height="1350" loading="lazy" src="../images/project3/final-sitemap.jpg" class="cs-image" alt="Field Museum mobile sitemap: Home branches into Visiting, Learning, Programs and Events, Research and Science, and About the Field, each with its subpages">
+        </a>
+      </div>
+      <p class="small mt-2 text-center">Select the sitemap to enlarge.</p>
+    </section>
+
+    <!-- Wireframes -->
+    <section class="row justify-content-center cs-section gy-4" aria-labelledby="lofi">
+      <div class="col-12">
+        <p class="cs-eyebrow fw-bold mb-1">Wireframes</p>
+        <h2 id="lofi" class="cs-headline">Cards give visitors immediate feedback</h2>
+        <p>Arjun&rsquo;s wireframes turn menu items into cards that go blue when selected. The Exhibitions page leads with the featured exhibit, then combinable filters.</p>
+      </div>
+      <div class="col-12">
+        <div class="row row-cols-1 row-cols-md-3 g-3 justify-content-center wireframe-grid">
+          <div class="col"><img src="../images/project3/wf-final-menu.jpg" class="wireframe reveal" alt="Menu wireframe with five category cards"></div>
+          <div class="col"><img src="../images/project3/wf-final-visiting-exhibitions.jpg" class="wireframe reveal" alt="Expanded Visiting menu wireframe with Exhibitions selected in blue"></div>
+          <div class="col"><img src="../images/project3/wf-final-exhibitions.jpg" class="wireframe reveal" alt="Exhibitions page wireframe with a featured main exhibit card, filters, and a list of current exhibitions"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tickets -->
+    <section class="cs-section" aria-labelledby="tickets">
+      <p class="cs-eyebrow fw-bold mb-1">Draft to Final</p>
+      <h2 id="tickets" class="cs-headline">Every ticket step now lives on one page</h2>
+      <p>The live site spread ticketing across disconnected pages, and its back button lost your choices.</p>
+      <div class="row g-4 justify-content-center mt-1">
+        <div class="col-6 col-md-3">
+          <figure>
+            <img width="360" height="1899" loading="lazy" src="../images/project3/draft-tickets.jpg" class="cs-image reveal" alt="Draft wireframe of the single-page ticket flow with plain sections for ticket type, date, quantity, add-ons and review">
+            <figcaption class="small mt-2 text-center">Draft: plain step sections</figcaption>
+          </figure>
+        </div>
+        <div class="col-6 col-md-3">
+          <figure>
+            <img width="603" height="3159" loading="lazy" src="../images/project3/final-tickets.jpg" class="cs-image reveal" alt="Final wireframe of the ticket page with step sections for ticket type, a calendar, a quantity counter, priced add-ons, and review and payment">
+            <figcaption class="small mt-2 text-center">Final: calendar, counters, priced add-ons</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing -->
+    <section class="row cs-section" aria-labelledby="closing">
+      <div class="col-12">
+        <p class="cs-eyebrow fw-bold mb-1">Conclusion</p>
+        <h2 id="closing" class="cs-headline">Labels carry the architecture</h2>
+        <p>Most gains came from renaming and regrouping, each rename checked with participants.</p>
+        <div class="row gy-3 mt-2">
+          <div class="col-12 col-md-4">
+            <h5 class="cs-emphasis mb-1">Mixed labels confuse</h5>
+            <p class="mb-0">Task and topic labels together left visitors unsure what a menu item held.</p>
+          </div>
+          <div class="col-12 col-md-4">
+            <h5 class="cs-emphasis mb-1">Depth goes unused</h5>
+            <p class="mb-0">Navigation past level 4 was rarely used.</p>
+          </div>
+          <div class="col-12 col-md-4">
+            <h5 class="cs-emphasis mb-1">One screen beats many</h5>
+            <p class="mb-0">People preferred information on one screen, which shaped the ticket and exhibition designs.</p>
+          </div>
+        </div>
+        <div class="row gy-3 mt-2">
+          <div class="col-12 col-md-6">
+            <h5 class="cs-emphasis mb-1">What I&rsquo;d do differently</h5>
+            <p class="mb-0">Word the tree test prompts more clearly; the research task&rsquo;s wording muddied two rounds.</p>
+          </div>
+          <div class="col-12 col-md-6">
+            <h5 class="cs-emphasis mb-1">What&rsquo;s next</h5>
+            <p class="mb-0">Give Research &amp; Science more focus and test an interactive prototype.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="d-flex flex-wrap justify-content-between align-items-center gap-3" aria-label="Case study navigation">
+      <a href="project2.html" class="btn btn-outline-moss"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i> Previous: Three-Point Lighting E-Learning</a>
+      <a href="../projects.html" class="btn btn-outline-moss"><i class="bi bi-grid me-1" aria-hidden="true"></i> All Projects</a>
+    </nav>
   </main>
 
   <!-- Footer -->
@@ -592,23 +558,35 @@
     }
   </script>
   <script>
-    // Case study tabs: a #tldr link opens the TLDR, the address follows the open
-    // tab, and the TLDR's button switches back to the full case study
-    const tldrTab = document.getElementById('tldr-tab');
-    if (location.hash === '#tldr') bootstrap.Tab.getOrCreateInstance(tldrTab).show();
-    document.querySelectorAll('.cs-tabs [data-bs-toggle="tab"]').forEach((tab) => {
-      tab.addEventListener('shown.bs.tab', () => {
-        history.replaceState(null, '', tab === tldrTab ? '#tldr' : location.pathname + location.search);
-        window.dispatchEvent(new Event('resize'));  // re-measure the before/after slider labels
-      });
-    });
-    document.querySelectorAll('[data-show-tab]').forEach((button) => {
-      button.addEventListener('click', () => {
-        bootstrap.Tab.getOrCreateInstance(document.querySelector(button.dataset.showTab)).show();
-        const smooth = !matchMedia('(prefers-reduced-motion: reduce)').matches;
-        document.querySelector('.cs-tabs').scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
-      });
-    });
+    // Count the task-success numbers up from 0 when they scroll into view. Without JavaScript, or with
+    // reduced motion turned on, the final numbers are simply shown.
+    (function () {
+      const els = document.querySelectorAll('[data-count-to]');
+      if (!els.length || !('IntersectionObserver' in window)) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const duration = 2600;
+      const show = (el, value) => {
+        const decimals = (el.getAttribute('data-count-to').split('.')[1] || '').length;
+        el.textContent = value.toFixed(decimals) + (el.getAttribute('data-suffix') || '');
+      };
+      const run = (el) => {
+        const target = parseFloat(el.getAttribute('data-count-to'));
+        const start = performance.now();
+        const tick = (now) => {
+          const p = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - p, 4); // slows gradually as it nears the final number
+          show(el, target * eased);
+          if (p < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+      };
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) { io.unobserve(e.target); run(e.target); }
+        });
+      }, { threshold: 0.6 });
+      els.forEach((el) => { show(el, 0); io.observe(el); });
+    })();
   </script>
 </body>
 </html>

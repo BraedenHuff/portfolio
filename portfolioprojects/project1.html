@@ -43,7 +43,7 @@
           <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="../aboutme.html">About Me</a></li>
           <li class="nav-item"><a class="nav-link active" aria-current="true" href="../projects.html">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="mailto:braedenmhuff@gmail.com">Contact<i class="bi bi-box-arrow-up-right ms-1 small" aria-hidden="true"></i><span class="visually-hidden"> (opens your email app)</span></a></li>
         </ul>
         <!-- Dark mode switch: right end of the navbar on lg, below the links in the phone menu -->
         <div class="theme-toggle-wrap">
@@ -62,34 +62,40 @@
   <main id="main" class="container-lg flex-grow-1 main-content case-study">
 
     <!-- Title -->
-    <header class="text-center mb-4 grow-in">
-      <h4 class="cs-eyebrow">Mosaic | Media-Tracking Prototype</h4>
-      <h1 class="mx-auto" style="max-width: 900px;">One app for everything worth reading, watching, playing, and hearing.</h1>
+    <header class="row justify-content-center text-center mb-4 grow-in">
+      <div class="col-12 col-lg-10">
+        <p class="cs-eyebrow cs-eyebrow-lead">Mosaic | Media-Tracking Prototype</p>
+        <h1 style="text-wrap: balance;">One app for everything worth reading, watching, playing, and hearing.</h1>
+      </div>
     </header>
 
     <div class="row justify-content-center cs-section grow-in grow-in-delay">
-      <div class="col-12 col-lg-8">
-        <img src="../images/project1/mosaic-mockup.jpg" class="cs-image" alt="Three Mosaic screens on phones: the For You home page with recommended books, movies and music, the onboarding screen reading &ldquo;Track books, movies, TV shows, games and music,&rdquo; and a sci-fi shelf in grid view">
+      <div class="col-12 col-lg-10">
+        <div class="mockup-hero" role="img" aria-label="Two Mosaic screens on tilted phones: the welcome screen reading &ldquo;Track books, movies, TV shows, games and music,&rdquo; and the &ldquo;Get started with tracking media&rdquo; screen, a grid of titles to log or save for later.">
+          <div class="mockup-hero-stage" aria-hidden="true">
+            <img src="../images/project1/mosaic-mockup-left.png" class="mh-phone mh-left" width="484" height="789" alt="">
+            <img src="../images/project1/mosaic-mockup-right.png" class="mh-phone mh-right" width="543" height="871" alt="">
+          </div>
+        </div>
       </div>
     </div>
 
     <!-- Overview -->
-    <section class="row cs-section" aria-labelledby="overview">
-      <div class="col-12 col-lg-2"><h4 id="overview">Project Overview</h4></div>
-      <div class="col-12 col-lg-10">
-        <p>Mosaic is a mobile app that unifies media tracking into a single platform. Built over a 10-week capstone with a four-person team, the project moved through competitive analysis, user interviews, and two rounds of usability testing, from a low-fidelity prototype to a high-fidelity design.</p>
+    <section class="row cs-glance" aria-labelledby="overview">
+      <div class="col-12 cs-label-col">
+        <h4 id="overview" aria-level="2">At A Glance</h4>
       </div>
-    </section>
-
-    <hr class="cs-divider cs-divider-tight">
-
-    <!-- Timeframe, Role & Tools -->
-    <div class="row cs-meta gy-4">
-      <div class="col-12 col-lg-4">
+      <div class="col-12 col-lg">
+        <p class="cs-lead">Mosaic is a mobile app for tracking books, movies, TV, music and games in one place, designed over 10 weeks as part of a four-person capstone team. Our research showed people want to reflect on what they consume but rarely do, so we built Mosaic to make tracking and reflecting low effort.</p>
+      </div>
+      <div class="w-100"></div>
+      <div class="col-12 cs-label-col order-3 order-lg-0 mt-4 mt-lg-0">
+        <div class="cs-meta">
+        <div class="mb-3">
         <p class="cs-emphasis mb-1"><em>Timeframe</em></p>
         <p>10 weeks</p>
-      </div>
-      <div class="col-12 col-lg-4">
+        </div>
+        <div class="mb-3">
         <p class="cs-emphasis mb-1"><em>My Role</em></p>
         <ul class="list-unstyled">
           <li>Research</li>
@@ -99,455 +105,676 @@
           <li>Prototyping</li>
           <li>Usability Testing</li>
         </ul>
-      </div>
-      <div class="col-12 col-lg-4">
-        <p class="cs-emphasis mb-1"><em>Tools</em></p>
+        </div>
+        <div class="mb-3">
+        <p class="cs-emphasis mb-1"><em>Tools &amp; Frameworks</em></p>
         <ul class="list-unstyled">
           <li>Figma</li>
           <li>FigJam</li>
           <li>Zoom</li>
           <li>Google Docs</li>
         </ul>
-      </div>
-    </div>
-
-    <!-- Case study tabs: the full write-up, or a TLDR of the problem, solution and outcome -->
-    <ul class="nav cs-tabs" role="tablist">
-      <li class="nav-item" role="presentation">
-        <button class="nav-link active" id="full-tab" data-bs-toggle="tab" data-bs-target="#case-study-full" type="button" role="tab" aria-controls="case-study-full" aria-selected="true">Full Case Study</button>
-      </li>
-      <li class="nav-item" role="presentation">
-        <button class="nav-link" id="tldr-tab" data-bs-toggle="tab" data-bs-target="#tldr" type="button" role="tab" aria-controls="tldr" aria-selected="false">TLDR</button>
-      </li>
-    </ul>
-
-    <div class="tab-content">
-      <div class="tab-pane fade show active" id="case-study-full" role="tabpanel" aria-labelledby="full-tab" tabindex="0">
-        <!-- The Challenge -->
-        <section class="row cs-section" aria-labelledby="challenge">
-          <div class="col-12 col-lg-2"><h4 id="challenge">The Challenge</h4></div>
-          <div class="col-12 col-lg-10">
-            <p class="cs-emphasis"><em>Tracking media means juggling apps, or tracking nothing. Mosaic brings it all into one place.</em></p>
-            <p>Entertainment media spans books, movies, TV, music, and games, but tracking it doesn't. Most people juggle separate apps for each format, or give up tracking altogether. Mosaic explores what a single, unified platform for documenting, organizing, and reflecting on media could look like.</p>
-          </div>
-        </section>
-
-        <!-- Goals -->
-        <section class="row cs-section" aria-labelledby="goals">
-          <div class="col-12 col-lg-2"><h4 id="goals">Goals</h4></div>
-          <div class="col-12 col-lg-10">
-            <p>Three goals shaped Mosaic's design: effortless tracking across media types, genuine support for reflection, and simple collection-building. Rather than separate tools for separate formats, Mosaic gives users one place to track, rate, and review everything they consume. We measured success through ease-of-use ratings, satisfaction scores, and task completion rates.</p>
-          </div>
-        </section>
-
-        <!-- Design Process -->
-        <section class="cs-section" aria-labelledby="process">
-          <h4 id="process" class="mb-4">My Design Process</h4>
-          <ol class="process-steps has-iterate reveal">
-            <li><span class="step"><i class="bi bi-people step-icon" aria-hidden="true"></i>Empathize</span></li>
-            <li><span class="step"><i class="bi bi-bullseye step-icon" aria-hidden="true"></i>Define</span></li>
-            <li><span class="step"><i class="bi bi-lightbulb step-icon" aria-hidden="true"></i>Ideate</span></li>
-            <li>
-              <span class="step-wrap">
-                <span class="step"><i class="bi bi-vector-pen step-icon" aria-hidden="true"></i>Prototype</span>
-                <span class="iterate-loop">Iterate <span class="iterate-arc" aria-hidden="true"></span></span>
-              </span>
-            </li>
-            <li>
-              <span class="step-wrap">
-                <span class="step"><i class="bi bi-clipboard-check step-icon" aria-hidden="true"></i>Test</span>
-                <span class="iterate-loop">Iterate <span class="iterate-arc" aria-hidden="true"></span></span>
-              </span>
-            </li>
-          </ol>
-        </section>
-
-        <!-- Methods -->
-        <section class="cs-section" aria-labelledby="methods">
-          <h4 id="methods" class="mb-4">Methods</h4>
-          <ol class="process-steps reveal">
-            <li><span class="step">Competitive Analysis</span></li>
-            <li><span class="step">Literature Review</span></li>
-            <li><span class="step">User Interviews</span></li>
-            <li class="iterate-next">
-              <span class="step">Prototyping</span>
-              <span class="iterate-connector"><span class="iterate-arrows" aria-hidden="true">&#8644;</span>Iterate</span>
-            </li>
-            <li><span class="step">Usability Testing</span></li>
-          </ol>
-        </section>
-
-        <!-- Research -->
-        <section class="cs-section" aria-labelledby="research">
-          <h2 id="research">Research</h2>
-
-          <div class="row cs-section gy-4 align-items-center">
-            <div class="col-12 col-lg-6">
-              <h3>Feature Matrix</h3>
-              <p>My team built a feature matrix comparing Mosaic's planned functionality against three competitors: Letterboxd, Goodreads, and Metacritic. Each existing tool covered only one or two media types, and none supported visually driven, flexible collection-building. This gap directly shaped Mosaic's multi-format tracking and shelf features.</p>
-            </div>
-            <div class="col-12 col-lg-6">
-              <figure class="mb-0 reveal">
-                <a href="../images/project1/feature-matrix.jpg" target="_blank" rel="noopener noreferrer">
-                  <img src="../images/project1/feature-matrix.jpg" class="cs-image" alt="Feature matrix comparing Mosaic with Metacritic, Goodreads and Letterboxd across seven features: onboarding preference selection, procedural rating, lists and collections, multimedia tracking, social features, algorithm-based recommendations and importing collections. Mosaic has all seven; Metacritic has only multimedia tracking; Goodreads and Letterboxd lack flexible collections, and none of the three fully supports importing.">
-                  <span class="visually-hidden"> (opens the full-size image in a new tab)</span>
-                </a>
-                <figcaption class="small mt-2 text-center">Select the matrix to open it full size.</figcaption>
-              </figure>
-            </div>
-          </div>
-
-          <div class="row cs-section gy-4 align-items-center">
-            <div class="col-12 col-lg-6 order-lg-last">
-              <h3>Heuristic Analysis</h3>
-              <p>I conducted a heuristic evaluation of Letterboxd and Goodreads using Nielsen's 10 usability heuristics, logging every violation and rating its severity. Letterboxd's most frequent issues were inconsistent visual standards and unclear system feedback; Goodreads struggled most with user control, including a lack of undo options when navigating between screens. These findings helped us avoid repeating the same friction points in our own design.</p>
-            </div>
-            <div class="col-12 col-lg-6">
-              <figure class="mb-0 reveal">
-                <a href="../images/project1/heuristic-analysis.png" target="_blank" rel="noopener noreferrer">
-                  <img src="../images/project1/heuristic-analysis.png" class="cs-image" alt="Chart of 101 heuristic violations by Nielsen heuristic and severity. Letterboxd had 50, 10 of them major or worse including 3 catastrophes, led by consistency and standards (15, mostly minor), visibility of system status (9) and user control and freedom (8); all 3 catastrophes were error-recovery failures. Goodreads had 51, 16 of them major, led by user control and freedom (16, 10 of them major), visibility of system status (15) and aesthetic and minimal design (11). Neither app violated flexibility and efficiency or help and documentation.">
-                  <span class="visually-hidden"> (opens the full-size image in a new tab)</span>
-                </a>
-                <figcaption class="small mt-2 text-center">Select the chart to open it full size.</figcaption>
-              </figure>
-            </div>
-          </div>
-
-          <!-- Literature Review -->
-          <h3>Literature Review</h3>
-          <p>We reviewed relevant literature to provide insights that informed the design.</p>
-          <div class="row g-4 mt-1">
-            <div class="col-12 col-lg-4">
-              <div class="card lit-card h-100">
-                <div class="card-body">
-                  <blockquote class="pull-quote">Virtual possessions are valued through long term reflection, personal organization, and selective expressions of identity.</blockquote>
-                  <p class="small mb-0">&ldquo;Virtual Possessions&rdquo; by William Odom, John Zimmerman, and Jodi Forlizzi (2010).</p>
-                </div>
-              </div>
-            </div>
-            <div class="col-12 col-lg-4">
-              <div class="card lit-card h-100">
-                <div class="card-body">
-                  <blockquote class="pull-quote">Collaborative media tools can support connection, emotional expression, and discovery.</blockquote>
-                  <p class="small mb-0">&ldquo;Hitting Pause: How User Perceptions of Collaborative Playlists Evolved in the United States During the COVID-19 Pandemic&rdquo; by So Yeon Park, Emily Redmond, Jonathan Berger, and Blair Kaneshiro (2022).</p>
-                </div>
-              </div>
-            </div>
-            <div class="col-12 col-lg-4">
-              <div class="card lit-card h-100">
-                <div class="card-body">
-                  <blockquote class="pull-quote">Personal data apps should make it easy to track your habits and turn that information into useful insights.</blockquote>
-                  <p class="small mb-0">&ldquo;A Stage-Based Model of Personal Informatics Systems&rdquo; by Ian Li, Anind Dey, and Jodi Forlizzi (2010).</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- Interviews -->
-        <section class="cs-section" aria-labelledby="interviews">
-          <h2 id="interviews">Interviews</h2>
-          <p>My team conducted semi-structured interviews with three participants to understand current media-tracking habits, pain points, and openness to a new solution.</p>
-
-          <div class="row mt-4 mb-4">
-            <div class="col-12 col-lg-2"><h4>Key Questions</h4></div>
-            <div class="col-12 col-lg-10">
-              <ul>
-                <li>How do people currently track (or not track) the media they consume?</li>
-                <li>What role do lists and organization play in their habits?</li>
-                <li>How important is reflection, and what stops people from doing it?</li>
-                <li>How do friends and social platforms influence discovery?</li>
-                <li>What would an ideal tracking solution look like?</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="row">
-            <div class="col-12 col-lg-2"><h4>What We Found</h4></div>
-            <div class="col-12 col-lg-10">
-              <p>Interviews revealed that most people default to passive tracking, like leaving a finished book on a shelf, rather than actively logging anything. All three participants said they wanted to write reflections but rarely followed through, citing effort and low motivation as the main obstacles. Friends and social platforms, especially Instagram, played a larger role in discovery than aggregated reviews. Participants were also confident, experienced list-makers, just not for media specifically.</p>
-              <div class="cs-callout">
-                <p class="mb-0"><strong>Research &rarr; Design:</strong> These findings shaped three design principles: keep every interaction as low-effort as possible, build a lightweight social layer around trusted recommendations, and lean into shelves and lists as a familiar, low-friction entry point into the app.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- Low-Fidelity Prototype -->
-        <section class="row justify-content-center cs-section gy-4" aria-labelledby="lofi">
-          <div class="col-12">
-            <h2 id="lofi">Low Fidelity Prototype</h2>
-            <p>Our first prototype focused on structure, navigation, and flow rather than visual design. It covered three core paths: onboarding, logging a diary entry, and adding an item to a shelf.</p>
-          </div>
-          <div class="col-12">
-            <!-- Onboarding 1 (the landing screen) and Onboarding 4-12 from the Mosaic Low-Fi
-                 Prototype Figma file (iPhone 17 frames, 402 x 874, exported at 2x) -->
-            <div class="row row-cols-2 row-cols-md-5 g-3 justify-content-center wireframe-grid">
-              <div class="col">
-                <img src="../images/project1/lofi-onboarding-01.png" class="wireframe reveal" alt="Low-fidelity onboarding, landing screen: the Mosaic name with options to create an account with email, Apple or Google" loading="lazy">
-              </div>
-              <div class="col">
-                <img src="../images/project1/lofi-onboarding-04.png" class="wireframe reveal" alt="Low-fidelity onboarding, Tell us about yourself: empty first and last name fields" loading="lazy">
-              </div>
-              <div class="col">
-                <img src="../images/project1/lofi-onboarding-05.png" class="wireframe reveal" alt="Low-fidelity onboarding, Tell us about yourself: first and last name filled in" loading="lazy">
-              </div>
-              <div class="col">
-                <img src="../images/project1/lofi-onboarding-06.png" class="wireframe reveal" alt="Low-fidelity onboarding, Which types of media are you interested in: Movies, Books, TV Shows, Music and Games, none selected" loading="lazy">
-              </div>
-              <div class="col">
-                <img src="../images/project1/lofi-onboarding-07.png" class="wireframe reveal" alt="Low-fidelity onboarding, Which types of media are you interested in: Movies, TV Shows and Music selected" loading="lazy">
-              </div>
-              <div class="col">
-                <img src="../images/project1/lofi-onboarding-08.png" class="wireframe reveal" alt="Low-fidelity onboarding, What are your favorite genres: genre chips for movies, TV shows and music, none selected" loading="lazy">
-              </div>
-              <div class="col">
-                <img src="../images/project1/lofi-onboarding-09.png" class="wireframe reveal" alt="Low-fidelity onboarding, What are your favorite genres: several genres selected" loading="lazy">
-              </div>
-              <div class="col">
-                <img src="../images/project1/lofi-onboarding-10.png" class="wireframe reveal" alt="Low-fidelity onboarding, Get started with tracking media: a grid of items to log or save for later" loading="lazy">
-              </div>
-              <div class="col">
-                <img src="../images/project1/lofi-onboarding-11.png" class="wireframe reveal" alt="Low-fidelity onboarding: a sheet for The Odyssey with In Progress, Finished and Save For Later options and an empty star rating" loading="lazy">
-              </div>
-              <div class="col">
-                <img src="../images/project1/lofi-onboarding-12.png" class="wireframe reveal" alt="Low-fidelity onboarding: The Odyssey marked Finished and rated four stars" loading="lazy">
-              </div>            </div>
-          </div>
-        </section>
-
-        <!-- Usability Testing Round 1 -->
-        <section class="cs-section" aria-labelledby="ut1">
-          <h2 id="ut1">Usability Testing Round 1</h2>
-
-          <div class="row mb-3">
-            <div class="col-12 col-lg-2"><h4>Scenarios</h4></div>
-            <div class="col-12 col-lg-10">
-              <p>My team and I conducted moderated usability tests with 5 users. They were presented with 3 scenarios; go through onboarding, log a reflection for a recently watched movie, and explore a shelf&rsquo;s view and add a new item to it.</p>
-              <ul class="list-unstyled">
-                <li class="mb-3"><strong>Scenario 1:</strong> Imagine you have just downloaded Mosaic for the very first time. Please proceed through the onboarding process in the way that feels most natural to you.</li>
-                <li class="mb-3"><strong>Scenario 2:</strong> Imagine you recently watched the movie Project Hail Mary and have just opened the app to write a reflection on it. Use the prototype to log a new entry in the way that feels most natural to you.</li>
-                <li><strong>Scenario 3:</strong> Imagine you want to add Dune: Part One to your Sci-Fi list. Use the prototype in the way that feels most natural to you and add a new movie to your previously made list.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="row mb-3">
-            <div class="col-12 col-lg-2"><h4>Metrics Tracked</h4></div>
-            <div class="col-12 col-lg-10">
-              <ul>
-                <li>Post-onboarding mental model accuracy</li>
-                <li>Task completion</li>
-                <li>Perceived task length</li>
-                <li>Open-ended feedback on confusion points</li>
-              </ul>
-            </div>
-          </div>
-          <div class="row mb-3">
-            <div class="col-12 col-lg-2"><h4>Success Criteria</h4></div>
-            <div class="col-12 col-lg-10">
-              <p>Participants should leave onboarding with an accurate sense of Mosaic's purpose, locate the correct entry point for logging media without assistance, and rate the shelf-adding process as easy to understand.</p>
-            </div>
-          </div>
-          <div class="row">
-            <div class="col-12 col-lg-2"><h4>Results</h4></div>
-            <div class="col-12 col-lg-10">
-              <p>Onboarding failed to establish a clear mental model. All participants struggled to explain Mosaic's purpose afterward. The &ldquo;+&rdquo; icon in the navigation menu was a major source of confusion, with most participants instinctively heading to the Diary page instead to log an entry. The search step for adding a new entry also caused repeated backtracking. Despite this, participants responded well to task pacing and rated the shelves page highly for clarity.</p>
-              <div class="cs-callout">
-                <p class="mb-0"><strong>What we changed:</strong> Based on Round 1 findings, we redesigned onboarding to include explanatory screens before sign-up, removed the &ldquo;+&rdquo; icon from the navigation menu in favor of a dedicated entry point on the Diary page, and improved the visibility of the shelf view toggle. The prototype was also fully visually designed for this round.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- Before & After -->
-        <section class="cs-section" aria-labelledby="before-after">
-          <h2 id="before-after">Before and After</h2>
-
-          <h4 class="mb-4">Onboarding &amp; Entry Flow</h4>
-          <!-- Click-through phones: they advance together every 5 seconds; select a screen to
-               pause or play both, or use the arrows to step through by hand -->
-          <div class="row g-5 mb-5">
-            <div class="col-12 col-md-6">
-              <figure class="flow-viewer reveal" aria-label="Low-fidelity onboarding flow, 13 screens">
-                <div class="flow-phone">
-                  <div class="flow-screen" title="Select to pause or play the slideshows">
-                    <img src="../images/project1/flow-lofi/login.jpg" alt="Low-fidelity, Login: Login screen: a logo placeholder, the Mosaic name, a placeholder tagline, a Get Started button and a sign-in link" data-screen="Login" class="is-active">
-                    <img src="../images/project1/flow-lofi/onboarding-01.jpg" alt="Low-fidelity, Onboarding 1: Create an account with email, Apple or Google" data-screen="Onboarding 1" loading="lazy">
-                    <img src="../images/project1/flow-lofi/onboarding-02.jpg" alt="Low-fidelity, Onboarding 2: Sign up with email: empty email, username and password fields and a disabled Sign up button" data-screen="Onboarding 2" loading="lazy">
-                    <img src="../images/project1/flow-lofi/onboarding-03.jpg" alt="Low-fidelity, Onboarding 3: Sign up with email: completed fields, each marked valid, and an active Sign up button" data-screen="Onboarding 3" loading="lazy">
-                    <img src="../images/project1/flow-lofi/onboarding-04.jpg" alt="Low-fidelity, Onboarding 4: Tell us about yourself: empty first and last name fields" data-screen="Onboarding 4" loading="lazy">
-                    <img src="../images/project1/flow-lofi/onboarding-05.jpg" alt="Low-fidelity, Onboarding 5: Tell us about yourself: name filled in as Jane Smith" data-screen="Onboarding 5" loading="lazy">
-                    <img src="../images/project1/flow-lofi/onboarding-06.jpg" alt="Low-fidelity, Onboarding 6: Which types of media are you interested in: Movies, Books, TV Shows, Music and Games, none selected" data-screen="Onboarding 6" loading="lazy">
-                    <img src="../images/project1/flow-lofi/onboarding-07.jpg" alt="Low-fidelity, Onboarding 7: Which types of media are you interested in: Movies, TV Shows and Music selected" data-screen="Onboarding 7" loading="lazy">
-                    <img src="../images/project1/flow-lofi/onboarding-08.jpg" alt="Low-fidelity, Onboarding 8: What are your favorite genres: genre chips for movies, TV shows and music, none selected" data-screen="Onboarding 8" loading="lazy">
-                    <img src="../images/project1/flow-lofi/onboarding-09.jpg" alt="Low-fidelity, Onboarding 9: What are your favorite genres: several genres selected" data-screen="Onboarding 9" loading="lazy">
-                    <img src="../images/project1/flow-lofi/onboarding-10.jpg" alt="Low-fidelity, Onboarding 10: Get started with tracking media: a grid of placeholder items to log or save for later" data-screen="Onboarding 10" loading="lazy">
-                    <img src="../images/project1/flow-lofi/onboarding-11.jpg" alt="Low-fidelity, Onboarding 11: A sheet for The Odyssey with In Progress, Finished and Save For Later options and an empty star rating" data-screen="Onboarding 11" loading="lazy">
-                    <img src="../images/project1/flow-lofi/onboarding-12.jpg" alt="Low-fidelity, Onboarding 12: The Odyssey marked Finished and rated four stars" data-screen="Onboarding 12" loading="lazy">
-                  </div>
-                </div>
-                <div class="flow-progress" aria-hidden="true"><span></span></div>
-                <div class="flow-controls">
-                  <button type="button" class="flow-btn flow-prev" aria-label="Previous screen"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg></button>
-                  <p class="flow-status" aria-live="off"><span class="flow-count">1 of 13</span></p>
-                  <button type="button" class="flow-btn flow-next" aria-label="Next screen"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M6 3.5 10.5 8 6 12.5"/></svg></button>
-                </div>
-                <figcaption class="small mt-2 text-center">Before: low-fidelity login and onboarding, from Login to Onboarding 12</figcaption>
-              </figure>
-            </div>
-            <div class="col-12 col-md-6">
-              <figure class="flow-viewer reveal" aria-label="High-fidelity onboarding flow, 16 screens">
-                <div class="flow-phone">
-                  <div class="flow-screen" title="Select to pause or play the slideshows">
-                    <img src="../images/project1/flow-hifi/info-1.jpg" alt="High-fidelity, Info Screen 1: Track books, movies, TV shows, games and music, over a soft pink, yellow and purple gradient" data-screen="Info Screen 1" class="is-active">
-                    <img src="../images/project1/flow-hifi/info-2.jpg" alt="High-fidelity, Info Screen 2: Add to your diary by logging, rating, and writing reflections about media you&rsquo;ve completed" data-screen="Info Screen 2" loading="lazy">
-                    <img src="../images/project1/flow-hifi/info-3.jpg" alt="High-fidelity, Info Screen 3: Create shelves to collect and organize your favorite media" data-screen="Info Screen 3" loading="lazy">
-                    <img src="../images/project1/flow-hifi/info-4.jpg" alt="High-fidelity, Info Screen 4: Share your activity with friends and explore recommendations" data-screen="Info Screen 4" loading="lazy">
-                    <img src="../images/project1/flow-hifi/login.jpg" alt="High-fidelity, Login: Login screen: the Mosaic logo and wordmark, &ldquo;Track, organize, and discover media&rdquo; and a purple Get Started button" data-screen="Login" loading="lazy">
-                    <img src="../images/project1/flow-hifi/onboarding-01.jpg" alt="High-fidelity, Onboarding 1: Create an account with email, Apple or Google, with the Mosaic logo above" data-screen="Onboarding 1" loading="lazy">
-                    <img src="../images/project1/flow-hifi/onboarding-02.jpg" alt="High-fidelity, Onboarding 2: Sign up with email: empty email, username and password fields and a faded Sign up button" data-screen="Onboarding 2" loading="lazy">
-                    <img src="../images/project1/flow-hifi/onboarding-03.jpg" alt="High-fidelity, Onboarding 3: Sign up with email: completed fields, each marked valid, and an active purple Sign up button" data-screen="Onboarding 3" loading="lazy">
-                    <img src="../images/project1/flow-hifi/onboarding-04.jpg" alt="High-fidelity, Onboarding 4: Tell us about yourself: empty first and last name fields" data-screen="Onboarding 4" loading="lazy">
-                    <img src="../images/project1/flow-hifi/onboarding-05.jpg" alt="High-fidelity, Onboarding 5: Tell us about yourself: name filled in as Jane Smith" data-screen="Onboarding 5" loading="lazy">
-                    <img src="../images/project1/flow-hifi/onboarding-06.jpg" alt="High-fidelity, Onboarding 6: Which types of media are you interested in: Movies, Books, TV Shows, Music and Games, none selected" data-screen="Onboarding 6" loading="lazy">
-                    <img src="../images/project1/flow-hifi/onboarding-07.jpg" alt="High-fidelity, Onboarding 7: Which types of media are you interested in: Movies, TV Shows and Music selected" data-screen="Onboarding 7" loading="lazy">
-                    <img src="../images/project1/flow-hifi/onboarding-08.jpg" alt="High-fidelity, Onboarding 8: What are your favorite genres: genre chips for movies, TV shows and music, none selected" data-screen="Onboarding 8" loading="lazy">
-                    <img src="../images/project1/flow-hifi/onboarding-09.jpg" alt="High-fidelity, Onboarding 9: What are your favorite genres: Drama, Thriller, Comedy, Pop and Hip-Hop selected" data-screen="Onboarding 9" loading="lazy">
-                    <img src="../images/project1/flow-hifi/onboarding-10.jpg" alt="High-fidelity, Onboarding 10: Get started with tracking media: a grid of real book, movie, music and game covers" data-screen="Onboarding 10" loading="lazy">
-                    <img src="../images/project1/flow-hifi/onboarding-15.jpg" alt="High-fidelity, Onboarding 15: Confirmation: Entry added to your diary, with a Got it button" data-screen="Onboarding 15" loading="lazy">
-                  </div>
-                </div>
-                <div class="flow-progress" aria-hidden="true"><span></span></div>
-                <div class="flow-controls">
-                  <button type="button" class="flow-btn flow-prev" aria-label="Previous screen"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg></button>
-                  <p class="flow-status" aria-live="off"><span class="flow-count">1 of 16</span></p>
-                  <button type="button" class="flow-btn flow-next" aria-label="Next screen"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M6 3.5 10.5 8 6 12.5"/></svg></button>
-                </div>
-                <figcaption class="small mt-2 text-center">After: high-fidelity info screens, login and onboarding, from Info Screen 1 to Onboarding 15</figcaption>
-              </figure>
-            </div>
-          </div>
-
-          <h4>Shelf View Toggle</h4>
-          <div class="row g-4">
-            <div class="col-12 col-md-6">
-              <figure>
-                <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=800&q=80" class="cs-image reveal" alt="Placeholder: shelf view toggle before redesign">
-                <figcaption class="small mt-2">Before: shelf view toggle</figcaption>
-              </figure>
-            </div>
-            <div class="col-12 col-md-6">
-              <figure>
-                <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80" class="cs-image reveal" alt="Placeholder: shelf view toggle after redesign">
-                <figcaption class="small mt-2">After: redesigned shelf view toggle</figcaption>
-              </figure>
-            </div>
-          </div>
-        </section>
-
-        <!-- Usability Testing Round 2 -->
-        <section class="cs-section" aria-labelledby="ut2">
-          <h2 id="ut2">Usability Testing Round 2</h2>
-
-          <div class="row mb-3">
-            <div class="col-12 col-lg-2"><h4>Scenarios</h4></div>
-            <div class="col-12 col-lg-10">
-              <p>Five new participants completed four tasks: (1) onboarding, (2) logging a reflection, (3) exploring shelf views and adding an item, and (4) creating a new shelf.</p>
-            </div>
-          </div>
-          <div class="row mb-3">
-            <div class="col-12 col-lg-2"><h4>Metrics Tracked</h4></div>
-            <div class="col-12 col-lg-10">
-              <ul>
-                <li>Post-onboarding confidence (5-point Likert scale)</li>
-                <li>Task success type (direct, indirect, or assisted)</li>
-                <li>Task-specific confidence and demand ratings</li>
-                <li>System Usability Scale (SUS) score</li>
-              </ul>
-            </div>
-          </div>
-          <div class="row mb-3">
-            <div class="col-12 col-lg-2"><h4>Success Criteria</h4></div>
-            <div class="col-12 col-lg-10">
-              <p>The participants should leave onboarding with high confidence in Mosaic's purpose, complete all four tasks without needing significant help, and report low perceived demand for regular use.</p>
-            </div>
-          </div>
-          <div class="row">
-            <div class="col-12 col-lg-2"><h4>Results</h4></div>
-            <div class="col-12 col-lg-10">
-              <div class="cs-callout d-flex flex-wrap align-items-center gap-3 mb-3">
-                <span class="stat">94.5</span>
-                <span>Mean SUS score, rated <strong>&ldquo;A+&rdquo;</strong> across all five participants</span>
-              </div>
-              <p>All participants left onboarding with a strong understanding of Mosaic's purpose, a clear improvement over Round 1. The updated entry point for logging media reduced friction significantly, though some participants still looked for it in the wrong place first. The redesigned shelf view toggle fully resolved the earlier discoverability issue. The team recorded a mean SUS score of 94.5, rated &ldquo;A+&rdquo; across all five participants. The clearest remaining issue was the preference-selection step during onboarding, which several participants found unnecessary and mildly frustrating.</p>
-            </div>
-          </div>
-        </section>
-
-        <!-- Prototype -->
-        <section class="cs-section" aria-labelledby="prototype">
-          <h2 id="prototype" class="mb-3">Prototype</h2>
-          <!-- Replace href with your Figma prototype link, and the placeholder below with an embed or walkthrough video. -->
-          <a href="#" class="btn btn-berry mb-4">View Figma Prototype <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i></a>
-          <div class="ratio ratio-16x9 prototype-embed reveal">
-            <div class="d-flex align-items-center justify-content-center text-center p-3">
-              <p class="mb-0"><i class="bi bi-play-circle fs-1 d-block mb-2" aria-hidden="true"></i>Prototype walkthrough video placeholder</p>
-            </div>
-          </div>
-        </section>
-
-        <!-- Closing -->
-        <section class="row cs-section" aria-labelledby="closing">
-          <div class="col-12 text-center"><h4 id="closing">Closing / Future Work</h4></div>
-          <div class="col-12">
-            <p>Mosaic validated a real need for unified, low-effort media tracking, and testing showed major usability gains between the low- and high-fidelity rounds. But the project also surfaced a challenge that design alone can't solve: even with an easy-to-use interface, users still lack intrinsic motivation to write reflections. Future work should explore how to lower the perceived cost of reflection, whether through more lightweight formats, prompts, or incentives, alongside continued refinement of onboarding and entry-point discoverability. There's also room to explore deeper integration with external platforms, a feature multiple participants requested directly.</p>
-          </div>
-        </section>
-      </div>
-
-      <!-- TLDR: the problem, the solution and the outcome at a glance -->
-      <div class="tab-pane fade" id="tldr" role="tabpanel" aria-labelledby="tldr-tab" tabindex="0">
-        <!-- The Problem -->
-        <section class="row cs-section" aria-labelledby="tldr-problem">
-          <div class="col-12 col-lg-2"><h4 id="tldr-problem">The Problem</h4></div>
-          <div class="col-12 col-lg-10">
-            <p class="cs-emphasis"><em>Tracking media means juggling a separate app for each format, or tracking nothing at all.</em></p>
-            <p>Books, movies, TV, music and games each have their own tracker, and none of them support flexible, visual collections. In interviews, people said they mostly track passively, like leaving a finished book on a shelf. They wanted to write reflections but rarely did, because it felt like too much effort. They also trusted friends&rsquo; recommendations more than aggregated reviews.</p>
-          </div>
-        </section>
-
-        <!-- The Solution -->
-        <section class="row cs-section" aria-labelledby="tldr-solution">
-          <div class="col-12 col-lg-2"><h4 id="tldr-solution">The Solution</h4></div>
-          <div class="col-12 col-lg-10">
-            <p>Mosaic is one mobile app for tracking, rating and reflecting on every type of media. Three principles from the research shaped it:</p>
-            <ul>
-              <li><strong>Low effort everywhere.</strong> Logging an entry or a reflection takes as few steps as possible.</li>
-              <li><strong>Shelves and lists first.</strong> People already make lists, so collections are the easy way in.</li>
-              <li><strong>A light social layer.</strong> Discovery is built around recommendations from people you trust.</li>
-            </ul>
-            <p>After the first round of testing, onboarding was rebuilt to explain the app before sign-up, logging moved to a dedicated entry point on the Diary page, and the shelf view toggle was made easier to find.</p>
-          </div>
-        </section>
-
-        <!-- The Outcome -->
-        <section class="row cs-section" aria-labelledby="tldr-outcome">
-          <div class="col-12 col-lg-2"><h4 id="tldr-outcome">The Outcome</h4></div>
-          <div class="col-12 col-lg-10">
-            <div class="cs-callout d-flex flex-wrap align-items-center gap-3 mb-3">
-              <span class="stat">94.5</span>
-              <span>Mean SUS score in Round 2, rated <strong>&ldquo;A+&rdquo;</strong> across all five participants</span>
-            </div>
-            <p>In Round 1, every participant struggled to explain what Mosaic was for after onboarding. In Round 2, all of them understood it. The open question is motivation: even with an easy interface, people still skip writing reflections, so future work should make reflecting feel lighter.</p>
-          </div>
-        </section>
-
-        <div class="text-center cs-section">
-          <button type="button" class="btn btn-berry btn-lg" data-show-tab="#full-tab">Read the Full Case Study<svg class="btn-arrow ms-2" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11M9.5 4l4 4-4 4"/></svg></button>
+        </div>
         </div>
       </div>
-    </div>
-    <a href="../projects.html" class="btn btn-outline-moss"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i> Back to Projects</a>
+      <div class="col-12 col-lg">
+        <div class="row gy-3">
+          <div class="col-12 col-md-4">
+            <h5 class="cs-emphasis mb-1">The Challenge</h5>
+            <p class="mb-0">Media tracking is scattered across apps, and people rarely write the reflections they want to.</p>
+          </div>
+          <div class="col-12 col-md-4">
+            <h5 class="cs-emphasis mb-1">The Solution</h5>
+            <p class="mb-0">One app built on low effort, familiar lists and trusted recommendations.</p>
+          </div>
+          <div class="col-12 col-md-4">
+            <h5 class="cs-emphasis mb-1">The Outcome</h5>
+            <p class="mb-0">Testing led us to rework onboarding and logging, and by the final round everyone could finish every task. The next challenge is making writing reflections feel lighter, since low motivation was one of the largest barriers users faced.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="cs-divider">
+
+    <!-- Design Process -->
+    <section class="row cs-section" aria-labelledby="process">
+      <div class="col-12 cs-label-col"><h4 id="process" aria-level="2">My Design Process</h4></div>
+      <div class="col-12 col-lg">
+        <ol class="process-steps has-iterate icon-circles reveal mb-0" aria-labelledby="process">
+          <li><span class="step"><i class="bi bi-people step-icon" aria-hidden="true"></i>Empathize</span></li>
+          <li><span class="step"><i class="bi bi-bullseye step-icon" aria-hidden="true"></i>Define</span></li>
+          <li><span class="step"><i class="bi bi-lightbulb step-icon" aria-hidden="true"></i>Ideate</span></li>
+          <li>
+            <span class="step-wrap">
+              <span class="step"><i class="bi bi-vector-pen step-icon" aria-hidden="true"></i>Prototype</span>
+              <span class="iterate-loop">Iterate <span class="iterate-arc" aria-hidden="true"></span></span>
+            </span>
+          </li>
+          <li>
+            <span class="step-wrap">
+              <span class="step"><i class="bi bi-clipboard-check step-icon" aria-hidden="true"></i>Test</span>
+              <span class="iterate-loop">Iterate <span class="iterate-arc" aria-hidden="true"></span></span>
+            </span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Goals -->
+    <section class="row cs-section" aria-labelledby="goals">
+      <div class="col-12 cs-label-col"><h4 id="goals" aria-level="2">Goals</h4></div>
+      <div class="col-12 col-lg">
+        <p>Rather than separate tools for separate formats, Mosaic gives users one place to track, rate, and review everything they consume. Three goals shaped Mosaic's design:</p>
+
+        <ul class="row g-3 list-unstyled mb-0">
+          <li class="col-12 col-md-4">
+            <div class="card goal-card h-100">
+              <div class="card-body">
+                <p class="goal-title fs-5 mb-0">Effortless tracking across media types</p>
+              </div>
+            </div>
+          </li>
+          <li class="col-12 col-md-4">
+            <div class="card goal-card h-100">
+              <div class="card-body">
+                <p class="goal-title fs-5 mb-0">Genuine support for reflection</p>
+              </div>
+            </div>
+          </li>
+          <li class="col-12 col-md-4">
+            <div class="card goal-card h-100">
+              <div class="card-body">
+                <p class="goal-title fs-5 mb-0">Simple collection-building</p>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Methods -->
+    <section class="row cs-section cs-methods" aria-labelledby="methods">
+      <div class="col-12 cs-label-col"><h4 id="methods" aria-level="2">Methods</h4></div>
+      <div class="col-12 col-lg">
+        <ol class="process-steps reveal">
+          <li><span class="step">Competitive Analysis</span></li>
+          <li><span class="step">Literature Review</span></li>
+          <li><span class="step">Interviews</span></li>
+          <li class="iterate-next">
+            <span class="step">Prototyping</span>
+            <span class="iterate-connector"><span class="iterate-arrows" aria-hidden="true">&#8644;</span>Iterate</span>
+          </li>
+          <li><span class="step">Usability Testing</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Research -->
+    <section class="cs-section" aria-labelledby="research">
+      <div class="row cs-section gy-4">
+        <div class="col-12">
+          <p class="cs-eyebrow fw-bold mb-1">Research: Feature Matrix</p>
+          <h2 id="research" class="cs-headline">No competitor offered flexible visual collections</h2>
+          <p>We compared Mosaic's planned features with Letterboxd, Goodreads and Metacritic. Only Metacritic fully spanned multiple media types. This gap shaped multi-format tracking and shelves.</p>
+        </div>
+        <div class="col-12">
+          <figure class="mb-0 reveal">
+            <a href="../images/project1/feature-matrix.jpg" target="_blank" rel="noopener noreferrer">
+              <img width="2000" height="996" loading="lazy" src="../images/project1/feature-matrix.jpg" class="cs-image" alt="Feature matrix comparing Mosaic with Metacritic, Goodreads and Letterboxd across seven features: onboarding preference selection, procedural rating, lists and collections, multimedia tracking, social features, algorithm-based recommendations and importing collections. Mosaic has all seven; Metacritic has only multimedia tracking; Goodreads and Letterboxd lack flexible collections, and none of the three fully supports importing.">
+              <span class="visually-hidden"> (opens the full-size image in a new tab)</span>
+            </a>
+            <figcaption class="small mt-2 text-center">Mosaic's planned features against three competitors. Select to enlarge.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="row cs-section gy-4">
+        <div class="col-12">
+          <p class="cs-eyebrow fw-bold mb-1">Research: Heuristic Evaluation</p>
+          <h2 class="cs-headline">101 violations showed what to avoid</h2>
+          <p>I evaluated Letterboxd and Goodreads against Nielsen's 10 heuristics and rated each violation's severity. Letterboxd struggled most with consistency and system status, Goodreads with user control.</p>
+          <p class="mb-0"><a href="https://docs.google.com/document/d/1Sa9IbjSJ1G23TkzoPW_J3_UaTv7h_x1PRsagFyykkvA/edit?usp=sharing" target="_blank" rel="noopener noreferrer">View the full heuristic evaluation <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i><span class="visually-hidden"> (Google Doc, opens in a new tab)</span></a></p>
+        </div>
+        <div class="col-12">
+          <figure class="he-chart mb-0 reveal">
+            <table role="table" aria-label="Heuristic violations by Nielsen heuristic and severity for Letterboxd and Goodreads">
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th role="columnheader" scope="col" class="he-label">Nielsen heuristic</th>
+                  <th role="columnheader" scope="col" class="he-lb">
+                    <span class="he-total"><span class="he-app">Letterboxd</span> <strong>50</strong> violations</span>
+                    <span class="he-note">10 major or worse, incl. 3 catastrophes</span>
+                  </th>
+                  <th role="columnheader" scope="col" class="he-gr">
+                    <span class="he-total"><span class="he-app">Goodreads</span> <strong>51</strong> violations</span>
+                    <span class="he-note">16 major, no catastrophes</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th role="rowheader" scope="row"><span class="he-num">1</span> Visibility of status</th>
+                  <td role="cell" class="he-lb"><span class="he-bar" style="--n: 9" aria-hidden="true"><span class="he-seg he-s1" style="--v: 3" title="Letterboxd: 3 cosmetic"></span><span class="he-seg he-s2" style="--v: 4" title="Letterboxd: 4 minor"></span><span class="he-seg he-s3" style="--v: 2" title="Letterboxd: 2 major"></span></span><span class="he-count">9</span><span class="visually-hidden"> violations: 3 cosmetic, 4 minor, 2 major</span></td>
+                  <td role="cell" class="he-gr"><span class="he-bar" style="--n: 15" aria-hidden="true"><span class="he-seg he-s2" style="--v: 12" title="Goodreads: 12 minor"></span><span class="he-seg he-s3" style="--v: 3" title="Goodreads: 3 major"></span></span><span class="he-count">15</span><span class="visually-hidden"> violations: 12 minor, 3 major</span></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row"><span class="he-num">2</span> Match to real world</th>
+                  <td role="cell" class="he-lb"><span class="he-bar" style="--n: 6" aria-hidden="true"><span class="he-seg he-s1" style="--v: 2" title="Letterboxd: 2 cosmetic"></span><span class="he-seg he-s2" style="--v: 4" title="Letterboxd: 4 minor"></span></span><span class="he-count">6</span><span class="visually-hidden"> violations: 2 cosmetic, 4 minor</span></td>
+                  <td role="cell" class="he-gr"><span class="he-bar" style="--n: 1" aria-hidden="true"><span class="he-seg he-s2" style="--v: 1" title="Goodreads: 1 minor"></span></span><span class="he-count">1</span><span class="visually-hidden"> violations: 1 minor</span></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row"><span class="he-num">3</span> User control &amp; freedom</th>
+                  <td role="cell" class="he-lb"><span class="he-bar" style="--n: 8" aria-hidden="true"><span class="he-seg he-s1" style="--v: 1" title="Letterboxd: 1 cosmetic"></span><span class="he-seg he-s2" style="--v: 3" title="Letterboxd: 3 minor"></span><span class="he-seg he-s3" style="--v: 4" title="Letterboxd: 4 major"></span></span><span class="he-count">8</span><span class="visually-hidden"> violations: 1 cosmetic, 3 minor, 4 major</span></td>
+                  <td role="cell" class="he-gr"><span class="he-bar" style="--n: 16" aria-hidden="true"><span class="he-seg he-s2" style="--v: 6" title="Goodreads: 6 minor"></span><span class="he-seg he-s3" style="--v: 10" title="Goodreads: 10 major"></span></span><span class="he-count">16</span><span class="visually-hidden"> violations: 6 minor, 10 major</span></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row"><span class="he-num">4</span> Consistency &amp; standards</th>
+                  <td role="cell" class="he-lb"><span class="he-bar" style="--n: 15" aria-hidden="true"><span class="he-seg he-s1" style="--v: 2" title="Letterboxd: 2 cosmetic"></span><span class="he-seg he-s2" style="--v: 13" title="Letterboxd: 13 minor"></span></span><span class="he-count">15</span><span class="visually-hidden"> violations: 2 cosmetic, 13 minor</span></td>
+                  <td role="cell" class="he-gr"><span class="he-bar" style="--n: 4" aria-hidden="true"><span class="he-seg he-s2" style="--v: 3" title="Goodreads: 3 minor"></span><span class="he-seg he-s3" style="--v: 1" title="Goodreads: 1 major"></span></span><span class="he-count">4</span><span class="visually-hidden"> violations: 3 minor, 1 major</span></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row"><span class="he-num">5</span> Error prevention</th>
+                  <td role="cell" class="he-lb"><span class="he-bar" style="--n: 1" aria-hidden="true"><span class="he-seg he-s2" style="--v: 1" title="Letterboxd: 1 minor"></span></span><span class="he-count">1</span><span class="visually-hidden"> violations: 1 minor</span></td>
+                  <td role="cell" class="he-gr"><span class="he-bar" style="--n: 4" aria-hidden="true"><span class="he-seg he-s2" style="--v: 2" title="Goodreads: 2 minor"></span><span class="he-seg he-s3" style="--v: 2" title="Goodreads: 2 major"></span></span><span class="he-count">4</span><span class="visually-hidden"> violations: 2 minor, 2 major</span></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row"><span class="he-num">6</span> Recognition over recall</th>
+                  <td role="cell" class="he-lb"><span class="he-bar" style="--n: 1" aria-hidden="true"><span class="he-seg he-s2" style="--v: 1" title="Letterboxd: 1 minor"></span></span><span class="he-count">1</span><span class="visually-hidden"> violations: 1 minor</span></td>
+                  <td role="cell" class="he-gr"><span class="he-count he-zero">0</span><span class="visually-hidden"> violations</span></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row"><span class="he-num">7</span> Flexibility &amp; efficiency</th>
+                  <td role="cell" class="he-lb"><span class="he-count he-zero">0</span><span class="visually-hidden"> violations</span></td>
+                  <td role="cell" class="he-gr"><span class="he-count he-zero">0</span><span class="visually-hidden"> violations</span></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row"><span class="he-num">8</span> Aesthetic &amp; minimal</th>
+                  <td role="cell" class="he-lb"><span class="he-bar" style="--n: 4" aria-hidden="true"><span class="he-seg he-s1" style="--v: 3" title="Letterboxd: 3 cosmetic"></span><span class="he-seg he-s2" style="--v: 1" title="Letterboxd: 1 minor"></span></span><span class="he-count">4</span><span class="visually-hidden"> violations: 3 cosmetic, 1 minor</span></td>
+                  <td role="cell" class="he-gr"><span class="he-bar" style="--n: 11" aria-hidden="true"><span class="he-seg he-s1" style="--v: 7" title="Goodreads: 7 cosmetic"></span><span class="he-seg he-s2" style="--v: 4" title="Goodreads: 4 minor"></span></span><span class="he-count">11</span><span class="visually-hidden"> violations: 7 cosmetic, 4 minor</span></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row"><span class="he-num">9</span> Error recovery</th>
+                  <td role="cell" class="he-lb"><span class="he-bar" style="--n: 6" aria-hidden="true"><span class="he-seg he-s2" style="--v: 2" title="Letterboxd: 2 minor"></span><span class="he-seg he-s3" style="--v: 1" title="Letterboxd: 1 major"></span><span class="he-seg he-s4" style="--v: 3" title="Letterboxd: 3 catastrophe"></span></span><span class="he-count">6</span><span class="visually-hidden"> violations: 2 minor, 1 major, 3 catastrophe</span></td>
+                  <td role="cell" class="he-gr"><span class="he-count he-zero">0</span><span class="visually-hidden"> violations</span></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row"><span class="he-num">10</span> Help &amp; documentation</th>
+                  <td role="cell" class="he-lb"><span class="he-count he-zero">0</span><span class="visually-hidden"> violations</span></td>
+                  <td role="cell" class="he-gr"><span class="he-count he-zero">0</span><span class="visually-hidden"> violations</span></td>
+                </tr>
+              </tbody>
+            </table>
+            <ul class="he-legend" aria-label="Severity scale"><li><span class="he-key he-s1" aria-hidden="true"></span>1 Cosmetic</li><li><span class="he-key he-s2" aria-hidden="true"></span>2 Minor</li><li><span class="he-key he-s3" aria-hidden="true"></span>3 Major</li><li><span class="he-key he-s4" aria-hidden="true"></span>4 Catastrophe</li></ul>
+            <p class="he-source">Mobile apps &middot; severity on Nielsen&rsquo;s 0&ndash;4 scale &middot; IDs 1&ndash;50 Letterboxd, 51&ndash;101 Goodreads</p>
+            <figcaption class="small mt-2 text-center">Severity &amp; Heuristics Breakdown Table</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Literature Review -->
+      <p class="cs-eyebrow fw-bold mb-1">Research: Literature Review</p>
+      <h2 class="cs-headline">What the literature told us</h2>
+      <p>We looked to relevant literature to inform our design.</p>
+      <div class="row g-4 mt-1">
+        <div class="col-12 col-lg-4">
+          <div class="card lit-card h-100">
+            <div class="card-body">
+              <p class="pull-quote">Virtual possessions gain value through reflection, organization and self-expression.</p>
+              <p class="small mb-0">Odom, Zimmerman &amp; Forlizzi, 2010</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4">
+          <div class="card lit-card h-100">
+            <div class="card-body">
+              <p class="pull-quote">Collaborative media tools can support connection, emotion and discovery.</p>
+              <p class="small mb-0">Park et al., 2022</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4">
+          <div class="card lit-card h-100">
+            <div class="card-body">
+              <p class="pull-quote">Personal data apps should make tracking easy and turn it into insight.</p>
+              <p class="small mb-0">Li, Dey &amp; Forlizzi, 2010</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interviews -->
+    <section class="cs-section" aria-labelledby="interviews">
+      <p class="cs-eyebrow fw-bold mb-1">Interviews</p>
+      <h2 id="interviews" class="cs-headline">People wanted to reflect, but effort stopped them</h2>
+      <p>While I completed the heuristic evaluations, my team held semi-structured interviews with three people about how they track, reflect on and discover media. Four patterns stood out.</p>
+
+      <div class="row g-3 my-3">
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card lit-card h-100">
+            <div class="card-body">
+              <h3 class="fs-5">Tracking is passive.</h3>
+              <p class="mb-0">Most treat something like a finished book on a shelf as the record.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card lit-card h-100">
+            <div class="card-body">
+              <h3 class="fs-5">Reflection stalls.</h3>
+              <p class="mb-0">All three wanted to write reflections but rarely did, citing effort and low motivation.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card lit-card h-100">
+            <div class="card-body">
+              <h3 class="fs-5">Friends drive discovery.</h3>
+              <p class="mb-0">Friends and social platforms, especially Instagram, mattered more than aggregated reviews.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card lit-card h-100">
+            <div class="card-body">
+              <h3 class="fs-5">Lists come naturally.</h3>
+              <p class="mb-0">They were confident list-makers, just not for media.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-5 mb-4">
+        <p class="cs-eyebrow fw-bold mb-1">Affinity Diagram</p>
+        <h3>Interview notes clustered into five themes</h3>
+        <p>My group grouped quotes and observations by theme, then drafted tentative design requirements.</p>
+        <p class="mb-3"><a href="https://www.figma.com/board/c8LcyhhqSdaaqNHCOuJE4l/Mosaic-Affinity-Diagram?node-id=0-1&amp;t=bv6f0j6DaY7exLRR-1" target="_blank" rel="noopener noreferrer">View the full affinity diagram in FigJam <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i><span class="visually-hidden"> (FigJam board, opens in a new tab)</span></a></p>
+        <figure class="mb-0 reveal">
+          <a href="../images/project1/affinity-diagram-full.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../images/project1/affinity-diagram.jpg" class="cs-image" width="2400" height="1131" style="height: auto" loading="lazy" alt="Affinity diagram of sticky notes from the interviews, grouped under five themes: important information about media items, multiple reflection methods and purposes, ideal design features, simple and flexible tracking preferred, and finding recommendations socially and personally. A list of tentative design requirements sits beside the groups.">
+            <span class="visually-hidden"> (opens the full-size image in a new tab)</span>
+          </a>
+          <figcaption class="small mt-2 text-center">Affinity diagram built in FigJam from our interviews. Select to enlarge.</figcaption>
+        </figure>
+      </div>
+
+      <div class="cs-callout">
+        <p class="mb-0"><strong>Research &rarr; Design:</strong> Keep every action low-effort &middot; Lead with shelves and lists &middot; Add a light social layer built on trusted recommendations</p>
+      </div>
+    </section>
+
+    <!-- Low-Fidelity Prototype -->
+    <section class="row justify-content-center cs-section gy-4" aria-labelledby="lofi">
+      <div class="col-12">
+        <p class="cs-eyebrow fw-bold mb-1">Low-Fidelity Prototype</p>
+        <h2 id="lofi" class="cs-headline">Structure first, visuals later</h2>
+        <p>Our first prototype tested navigation and flow across three paths: onboarding, logging a diary entry and adding to a shelf.</p>
+      </div>
+      <div class="col-12 col-lg-8">
+        <!-- One example screen from each flow, from the Mosaic Low-Fi Prototype Figma file. -->
+        <div class="row row-cols-3 g-3 justify-content-center wireframe-grid">
+          <div class="col">
+            <figure class="mb-0 reveal">
+              <div class="flow-phone">
+                <div class="flow-screen">
+                  <img src="../images/project1/flow-lofi/onboarding-10.jpg" width="402" height="874" alt="Low-fidelity onboarding: Get started with tracking media, a grid of titles to log or save for later" loading="lazy">
+                </div>
+              </div>
+              <figcaption class="small mt-2 text-center">Onboarding: start tracking</figcaption>
+            </figure>
+          </div>
+          <div class="col">
+            <figure class="mb-0 reveal">
+              <div class="flow-phone">
+                <div class="flow-screen">
+                  <img src="../images/project1/flow-lofi/logging-06.jpg" width="402" height="874" alt="Low-fidelity logging flow: search results for Project Hail Mary across movie, book and soundtrack" loading="lazy">
+                </div>
+              </div>
+              <figcaption class="small mt-2 text-center">Logging: search for an entry</figcaption>
+            </figure>
+          </div>
+          <div class="col">
+            <figure class="mb-0 reveal">
+              <div class="flow-phone">
+                <div class="flow-screen">
+                  <img src="../images/project1/flow-lofi/shelf-08.jpg" width="402" height="874" alt="Low-fidelity shelf flow: movie details for Dune: Part One with an Add to Shelf button" loading="lazy">
+                </div>
+              </div>
+              <figcaption class="small mt-2 text-center">Shelves: movie details</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Usability Testing Round 1 -->
+    <section class="cs-section" aria-labelledby="ut1">
+      <p class="cs-eyebrow fw-bold mb-1">Usability Testing</p>
+      <h2 id="ut1" class="cs-headline">Round 1: everyone struggled to explain the app</h2>
+      <p>Five people completed three moderated tasks: onboard, log a movie reflection, and explore a shelf and add to it.</p>
+
+      <table class="table my-4">
+        <thead>
+          <tr><th scope="col" class="w-50">What we saw</th><th scope="col">What we changed</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Everyone struggled to explain Mosaic's purpose after onboarding</td><td>Added explanatory screens before sign-up</td></tr>
+          <tr><td>The &ldquo;+&rdquo; icon confused people; most went to Diary to log</td><td>Removed it from navigation and put logging on the Diary page</td></tr>
+        </tbody>
+      </table>
+      <p>Pacing worked well, and people rated the shelves page clear. Searching for an item caused backtracking. We also made the shelf view toggle easier to see, and fully visually designed the prototype for this round.</p>
+
+      <details>
+        <summary class="cs-emphasis mb-3">Test details</summary>
+        <div class="row mb-3">
+          <div class="col-12 cs-label-col"><h3 class="fs-5">Scenarios</h3></div>
+          <div class="col-12 col-lg">
+            <p>Each of the five participants received three scenarios.</p>
+            <ul class="list-unstyled">
+              <li class="mb-3"><strong>Scenario 1:</strong> Imagine you have just downloaded Mosaic for the very first time. Please proceed through the onboarding process in the way that feels most natural to you.</li>
+              <li class="mb-3"><strong>Scenario 2:</strong> Imagine you recently watched the movie Project Hail Mary and have just opened the app to write a reflection on it. Use the prototype to log a new entry in the way that feels most natural to you.</li>
+              <li><strong>Scenario 3:</strong> Imagine you want to add Dune: Part One to your Sci-Fi list. Use the prototype in the way that feels most natural to you and add a new movie to your previously made list.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="row mb-3">
+          <div class="col-12 cs-label-col"><h3 class="fs-5">Metrics Tracked</h3></div>
+          <div class="col-12 col-lg">
+            <ul>
+              <li>Post-onboarding mental model accuracy</li>
+              <li>Task completion</li>
+              <li>Perceived task length</li>
+              <li>Open-ended feedback on confusion points</li>
+            </ul>
+          </div>
+        </div>
+        <div class="row mb-3">
+          <div class="col-12 cs-label-col"><h3 class="fs-5">Success Criteria</h3></div>
+          <div class="col-12 col-lg">
+            <p>Participants should leave onboarding with an accurate sense of Mosaic's purpose, locate the correct entry point for logging media without assistance, and rate the shelf-adding process as easy to understand.</p>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- Before & After -->
+    <section class="cs-section" aria-labelledby="before-after">
+      <p class="cs-eyebrow fw-bold mb-1">What changed: Onboarding</p>
+      <h2 id="before-after" class="cs-headline mb-4">Users struggled to explain the app, so info screens now introduce it before sign-up</h2>
+      <div class="row g-4 mb-5">
+        <div class="col-12 col-lg-6">
+          <figure class="compare reveal">
+            <div class="compare-pair">
+              <div>
+                <div class="flow-phone">
+                  <div class="flow-screen">
+                    <img src="../images/project1/flow-lofi/login.jpg" width="603" height="1311" alt="Before: the first screen shows a placeholder logo and tagline, then a Get Started button" loading="lazy">
+                    <span class="compare-mark" style="left: 6.0%; top: 75.3%; width: 88.1%; height: 6.6%" aria-hidden="true"></span>
+                  </div>
+                </div>
+                <p class="compare-label">Before</p>
+              </div>
+              <div>
+                <div class="flow-phone">
+                  <div class="flow-screen">
+                    <img src="../images/project1/flow-hifi/info-1.jpg" width="603" height="1311" alt="After: the first screen introduces the app: Track books, movies, TV shows, games and music, with four progress markers" loading="lazy">
+                    <span class="compare-mark" style="left: 5.5%; top: 30.2%; width: 89.1%; height: 21.5%" aria-hidden="true"></span>
+                  </div>
+                </div>
+                <p class="compare-label">After</p>
+              </div>
+            </div>
+            <figcaption class="small mt-2 text-center">A four-screen introduction now comes before Get Started</figcaption>
+          </figure>
+        </div>
+        <div class="col-12 col-lg-6">
+          <figure class="compare reveal">
+            <div class="compare-pair">
+              <div>
+                <div class="flow-phone">
+                  <div class="flow-screen">
+                    <img src="../images/project1/flow-lofi/onboarding-12.jpg" width="603" height="1311" alt="Before: rating The Odyssey with three status tiles and a star rating" loading="lazy">
+                    <span class="compare-mark" style="left: 5.5%; top: 74.6%; width: 89.1%; height: 22.4%" aria-hidden="true"></span>
+                  </div>
+                </div>
+                <p class="compare-label">Before</p>
+              </div>
+              <div>
+                <div class="flow-phone">
+                  <div class="flow-screen">
+                    <img src="../images/project1/flow-hifi/onboarding-14.jpg" width="402" height="874" alt="After: rating The Odyssey with a status toggle, star rating, optional thoughts field and Save button" loading="lazy">
+                    <span class="compare-mark" style="left: 3.0%; top: 54.9%; width: 94.0%; height: 39.6%" aria-hidden="true"></span>
+                  </div>
+                </div>
+                <p class="compare-label">After</p>
+              </div>
+            </div>
+            <figcaption class="small mt-2 text-center">Rating a first item now includes optional thoughts and a Save button</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <p class="cs-eyebrow fw-bold mb-1">What changed: Logging</p>
+      <h2 class="cs-headline mb-4">People looked in Diary, so logging moved there</h2>
+      <div class="row g-4 mb-5">
+        <div class="col-12 col-lg-6">
+          <figure class="compare reveal">
+            <div class="compare-pair">
+              <div>
+                <div class="flow-phone">
+                  <div class="flow-screen">
+                    <img src="../images/project1/flow-lofi/logging-01.jpg" width="402" height="874" alt="Before: the Diary, with a floating plus button beside the navigation bar" loading="lazy">
+                    <span class="compare-mark" style="left: 79.9%; top: 89.7%; width: 16.4%; height: 7.6%" aria-hidden="true"></span>
+                  </div>
+                </div>
+                <p class="compare-label">Before</p>
+              </div>
+              <div>
+                <div class="flow-phone">
+                  <div class="flow-screen">
+                    <img src="../images/project1/flow-hifi/logging-01.jpg" width="402" height="874" alt="After: the Diary, with the plus button in its header and none beside the navigation bar" loading="lazy">
+                    <span class="compare-mark" style="left: 84.6%; top: 5.9%; width: 11.9%; height: 5.5%" aria-hidden="true"></span>
+                  </div>
+                </div>
+                <p class="compare-label">After</p>
+              </div>
+            </div>
+            <figcaption class="small mt-2 text-center">The add button moved from the navigation bar to the Diary header</figcaption>
+          </figure>
+        </div>
+        <div class="col-12 col-lg-6">
+          <figure class="compare reveal">
+            <div class="compare-pair">
+              <div>
+                <div class="flow-phone">
+                  <div class="flow-screen">
+                    <img src="../images/project1/flow-lofi/logging-02.jpg" width="402" height="874" alt="Before: a screen titled Search, with a large Add Custom Entry button above the keyboard" loading="lazy">
+                    <span class="compare-mark" style="left: 2.0%; top: 52.9%; width: 96.0%; height: 8.4%" aria-hidden="true"></span>
+                  </div>
+                </div>
+                <p class="compare-label">Before</p>
+              </div>
+              <div>
+                <div class="flow-phone">
+                  <div class="flow-screen">
+                    <img src="../images/project1/flow-hifi/logging-02.jpg" width="402" height="874" alt="After: a screen titled Add to Diary, with a small Custom button in the header" loading="lazy">
+                    <span class="compare-mark" style="left: 72.1%; top: 6.4%; width: 26.4%; height: 5.0%" aria-hidden="true"></span>
+                  </div>
+                </div>
+                <p class="compare-label">After</p>
+              </div>
+            </div>
+            <figcaption class="small mt-2 text-center">Search is now named Add to Diary, with custom entries in the header</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <p class="cs-eyebrow fw-bold mb-1">What changed: Shelf view</p>
+      <h2 class="cs-headline mb-4">We made the view toggle easier to find</h2>
+      <div class="row g-4">
+        <div class="col-12 col-lg-6">
+          <figure class="compare reveal">
+            <div class="compare-pair">
+              <div>
+                <div class="flow-phone">
+                  <div class="flow-screen">
+                    <img src="../images/project1/flow-lofi/shelf-02.jpg" width="402" height="874" alt="Before: the sci-fi shelf, with only a small arrow beside the shelf name to change the view" loading="lazy">
+                    <span class="compare-mark" style="left: 10.9%; top: 6.3%; width: 33.8%; height: 4.9%" aria-hidden="true"></span>
+                  </div>
+                </div>
+                <p class="compare-label">Before</p>
+              </div>
+              <div>
+                <div class="flow-phone">
+                  <div class="flow-screen">
+                    <img src="../images/project1/flow-hifi/shelf-02.jpg" width="402" height="874" alt="After: the sci-fi shelf, with grid and list toggle buttons in the header" loading="lazy">
+                    <span class="compare-mark" style="left: 61.7%; top: 6.2%; width: 24.4%; height: 4.8%" aria-hidden="true"></span>
+                  </div>
+                </div>
+                <p class="compare-label">After</p>
+              </div>
+            </div>
+            <figcaption class="small mt-2 text-center">A visible grid and list toggle replaces the arrow beside the shelf name</figcaption>
+          </figure>
+        </div>
+        <div class="col-12 col-lg-6">
+          <figure class="compare reveal">
+            <div class="compare-pair">
+              <div>
+                <div class="flow-phone">
+                  <div class="flow-screen">
+                    <img src="../images/project1/flow-lofi/shelf-09.jpg" width="402" height="874" alt="Before: after adding Dune: Part One, the button reads Added to Shelf" loading="lazy">
+                    <span class="compare-mark" style="left: 1.7%; top: 41.1%; width: 96.5%; height: 9.2%" aria-hidden="true"></span>
+                  </div>
+                </div>
+                <p class="compare-label">Before</p>
+              </div>
+              <div>
+                <div class="flow-phone">
+                  <div class="flow-screen">
+                    <img src="../images/project1/flow-hifi/shelf-07.jpg" width="402" height="874" alt="After: after adding Dune: Part One, the button reads Added to sci-fi Shelf" loading="lazy">
+                    <span class="compare-mark" style="left: 1.7%; top: 41.1%; width: 96.5%; height: 9.2%" aria-hidden="true"></span>
+                  </div>
+                </div>
+                <p class="compare-label">After</p>
+              </div>
+            </div>
+            <figcaption class="small mt-2 text-center">The confirmation now names the shelf</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Usability Testing Round 2 -->
+    <section class="cs-section" aria-labelledby="ut2">
+      <p class="cs-eyebrow fw-bold mb-1">Usability Testing</p>
+      <h2 id="ut2" class="cs-headline">Round 2: everyone left onboarding understanding the app</h2>
+      <p>Five new participants onboarded, logged a reflection, explored shelf views and added an item, and created a shelf.</p>
+
+      <ul>
+        <li>All five strongly understood Mosaic's purpose.</li>
+        <li>The new logging entry point reduced friction, though some still looked elsewhere first.</li>
+        <li>The redesigned toggle resolved the discoverability issue.</li>
+      </ul>
+
+      <details>
+        <summary class="cs-emphasis mb-3">Test details</summary>
+        <div class="row mb-3">
+          <div class="col-12 cs-label-col"><h3 class="fs-5">Scenarios</h3></div>
+          <div class="col-12 col-lg">
+            <p>Each of the five participants received four scenarios.</p>
+            <ul class="list-unstyled">
+              <li class="mb-3"><strong>Scenario 1:</strong> Imagine you have just downloaded Mosaic for the very first time. Please proceed through the onboarding process in the way that feels most natural to you.</li>
+              <li class="mb-3"><strong>Scenario 2:</strong> Imagine you recently watched the movie Project Hail Mary and have just opened the app to write a reflection on it. Use the prototype to log a new entry in the way that feels most natural to you.</li>
+              <li class="mb-3"><strong>Scenario 3:</strong> Open your Sci-Fi list and explore the different views that are available. Then add Dune: Part One to your Sci-Fi list in the way that feels most natural to you.</li>
+              <li><strong>Scenario 4:</strong> If you wanted to create a brand new shelf from scratch, where would you go to do that?</li>
+            </ul>
+          </div>
+        </div>
+        <div class="row mb-3">
+          <div class="col-12 cs-label-col"><h3 class="fs-5">Metrics Tracked</h3></div>
+          <div class="col-12 col-lg">
+            <ul>
+              <li>Post-onboarding confidence (5-point Likert scale)</li>
+              <li>Task success type (direct, indirect, or assisted)</li>
+              <li>Task-specific confidence and demand ratings</li>
+              <li>System Usability Scale (SUS) score</li>
+            </ul>
+          </div>
+        </div>
+        <div class="row mb-3">
+          <div class="col-12 cs-label-col"><h3 class="fs-5">Success Criteria</h3></div>
+          <div class="col-12 col-lg">
+            <p>The participants should leave onboarding with high confidence in Mosaic's purpose, complete all four tasks without needing significant help, and report low perceived demand for regular use.</p>
+          </div>
+        </div>
+      </details>
+
+      <div class="d-flex flex-wrap justify-content-center gap-4 mt-4 mb-0">
+        <div class="stat-item">
+          <span class="stat-circle" aria-hidden="true"><span class="stat" data-count-to="100" data-suffix="%">100%</span></span>
+          <span class="stat-label"><span class="visually-hidden">100% </span>Task completion</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-circle" aria-hidden="true"><span class="stat" data-count-to="73" data-suffix="%">73%</span></span>
+          <span class="stat-label"><span class="visually-hidden">73% </span>Direct success</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prototype -->
+    <section class="cs-section" aria-labelledby="prototype">
+      <p class="cs-eyebrow fw-bold mb-1">Prototype</p>
+      <h2 id="prototype" class="cs-headline mb-3">See Mosaic in action</h2>
+      <div class="flow-viewer video-viewer reveal mt-4">
+        <div class="flow-phone">
+          <div class="flow-screen">
+            <video controls muted playsinline preload="metadata" width="604" height="1312" poster="../images/project1/mosaic-walkthrough-poster.jpg" aria-label="Silent walkthrough of the Mosaic prototype: onboarding, the home feed, logging and shelves">
+              <source src="../images/project1/mosaic-walkthrough.mp4" type="video/mp4">
+              <a href="../images/project1/mosaic-walkthrough.mp4">Download the walkthrough video</a>
+            </video>
+            <span class="video-badge" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="M5 3 13 8 5 13Z"/></svg></span>
+          </div>
+        </div>
+        <div class="video-controls" hidden>
+          <button type="button" class="flow-btn video-toggle" aria-label="Play video"><svg class="icon-play" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M5 3.5 12.5 8 5 12.5Z"/></svg><svg class="icon-pause" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg></button>
+          <input type="range" class="video-seek" min="0" max="84.2" step="0.1" value="0" aria-label="Seek through the video">
+          <span class="flow-count video-time">0:00 / 1:24</span>
+        </div>
+      </div>
+      <div class="text-center mt-4">
+        <a href="https://www.figma.com/proto/NhhStDUdw2EGXvyGtCfU0K/Mosiac-Hi-Fi-Prototype?node-id=1-807&amp;p=f&amp;viewport=184%2C25%2C0.1&amp;t=K2AwezQU8Zt28DVp-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=1%3A807&amp;page-id=0%3A1" class="btn btn-berry" target="_blank" rel="noopener noreferrer">View the Final Prototype <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i><span class="visually-hidden"> (opens in a new tab)</span></a>
+      </div>
+    </section>
+
+    <!-- Closing -->
+    <section class="row cs-section" aria-labelledby="closing">
+      <div class="col-12">
+        <p class="cs-eyebrow fw-bold mb-1">Conclusion</p>
+        <h2 id="closing" class="cs-headline">Easy tracking doesn't guarantee reflection</h2>
+        <p>Mosaic validated a real need for unified, low-effort media tracking, and testing showed major usability gains between the low- and high-fidelity rounds. But the project also surfaced a challenge that design alone can't solve: even with an easy-to-use interface, users still lack intrinsic motivation to write reflections. Future work should explore how to lower the perceived cost of reflection, whether through more lightweight formats, prompts, or incentives, alongside continued refinement of onboarding and entry-point discoverability. There's also room to explore deeper integration with external platforms, a feature multiple participants requested directly.</p>
+        <div class="row gy-3 mt-2">
+          <div class="col-12 col-md-4">
+            <h5 class="cs-emphasis mb-1">What worked</h5>
+            <p class="mb-0">Clearer onboarding and a new logging entry point addressed major Round 1 problems.</p>
+          </div>
+          <div class="col-12 col-md-4">
+            <h5 class="cs-emphasis mb-1">What&rsquo;s unsolved</h5>
+            <p class="mb-0">Even with an easy interface, people lack motivation to write reflections.</p>
+          </div>
+          <div class="col-12 col-md-4">
+            <h5 class="cs-emphasis mb-1">What&rsquo;s next</h5>
+            <p class="mb-0">Try lighter formats, prompts or incentives; refine onboarding and logging; explore the external integrations several participants requested.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="d-flex flex-wrap justify-content-between align-items-center gap-3" aria-label="Case study navigation">
+      <a href="../projects.html" class="btn btn-outline-moss"><i class="bi bi-grid me-1" aria-hidden="true"></i> All Projects</a>
+      <a href="project2.html" class="btn btn-outline-moss">Next: Three-Point Lighting E-Learning <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+    </nav>
   </main>
 
   <!-- Footer -->
@@ -582,145 +809,114 @@
     }
   </script>
   <script>
-    // Case study tabs: a #tldr link opens the TLDR, the address follows the open
-    // tab, and the TLDR's button switches back to the full case study
-    const tldrTab = document.getElementById('tldr-tab');
-    if (location.hash === '#tldr') bootstrap.Tab.getOrCreateInstance(tldrTab).show();
-    document.querySelectorAll('.cs-tabs [data-bs-toggle="tab"]').forEach((tab) => {
-      tab.addEventListener('shown.bs.tab', () => {
-        history.replaceState(null, '', tab === tldrTab ? '#tldr' : location.pathname + location.search);
-        window.dispatchEvent(new Event('resize'));  // re-measure the before/after slider labels
-      });
-    });
-    document.querySelectorAll('[data-show-tab]').forEach((button) => {
-      button.addEventListener('click', () => {
-        bootstrap.Tab.getOrCreateInstance(document.querySelector(button.dataset.showTab)).show();
-        const smooth = !matchMedia('(prefers-reduced-motion: reduce)').matches;
-        document.querySelector('.cs-tabs').scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
-      });
-    });
+    // Count the task-success numbers up from 0 when they scroll into view. Without JavaScript, or with
+    // reduced motion turned on, the final numbers are simply shown.
+    (function () {
+      const els = document.querySelectorAll('[data-count-to]');
+      if (!els.length || !('IntersectionObserver' in window)) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const duration = 2600;
+      const show = (el, value) => {
+        const decimals = (el.getAttribute('data-count-to').split('.')[1] || '').length;
+        el.textContent = value.toFixed(decimals) + (el.getAttribute('data-suffix') || '');
+      };
+      const run = (el) => {
+        const target = parseFloat(el.getAttribute('data-count-to'));
+        const start = performance.now();
+        const tick = (now) => {
+          const p = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - p, 4); // slows gradually as it nears the final number
+          show(el, target * eased);
+          if (p < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+      };
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) { io.unobserve(e.target); run(e.target); }
+        });
+      }, { threshold: 0.6 });
+      els.forEach((el) => { show(el, 0); io.observe(el); });
+    })();
   </script>
   <script>
-    // Click-through flows. The phones advance on a shared clock, one screen every 5 seconds,
-    // while they're on screen (the low-fidelity phone joins at the high-fidelity Login
-    // screen; see below), with a progress bar under each phone counting down to its next
-    // screen. Hovering a phone or focusing its controls holds them (the bars freeze);
-    // selecting either screen pauses or plays both (they start paused for visitors who
-    // prefer reduced motion). Use the arrows (or the left and right arrow keys) to step
-    // through by hand; the next two screens load ahead of time. Screens cross-fade.
+    // Prototype walkthrough. The video sits in the same phone frame as the screen comparisons, so a play
+    // button and scrubber underneath stand in for the browser's own controls, which the
+    // rounded screen would clip. Selecting the screen also plays or pauses. It plays on its
+    // own (muted) once at least half the screen is in view and pauses when scrolled away,
+    // unless the visitor paused it or prefers reduced motion. Without scripts the native
+    // controls stay.
     (() => {
-      const viewers = [...document.querySelectorAll('.flow-viewer')];
-      if (!viewers.length) return;
-      const DELAY = 5000;
-      const FADE = 600;   // matches the flowIn animation in styles.css
+      const viewer = document.querySelector('.video-viewer');
+      if (!viewer) return;
+      const video = viewer.querySelector('video');
+      const controls = viewer.querySelector('.video-controls');
+      const button = viewer.querySelector('.video-toggle');
+      const seek = viewer.querySelector('.video-seek');
+      const time = viewer.querySelector('.video-time');
+      const clock = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+      let length = Number(seek.max);
 
-      const flows = viewers.map((viewer) => {
-        const screens = [...viewer.querySelectorAll('.flow-screen img')];
-        const count = viewer.querySelector('.flow-count');
-        const flow = { viewer, current: 0, length: screens.length, bar: viewer.querySelector('.flow-progress span') };
-        flow.show = (index, announce) => {
-          const previous = screens[flow.current];
-          flow.current = (index + screens.length) % screens.length;
-          const next = screens[flow.current];
-          if (next !== previous) {
-            // keep the old screen showing underneath while the new one fades in over it
-            screens.forEach((img) => img.classList.remove('is-prev'));
-            previous.classList.remove('is-active');
-            previous.classList.add('is-prev');
-            clearTimeout(flow.fadeTimer);
-            flow.fadeTimer = setTimeout(() => previous.classList.remove('is-prev'), FADE);
-          }
-          next.classList.add('is-active');
-          [1, 2].forEach((ahead) => { screens[(flow.current + ahead) % screens.length].loading = 'eager'; });
-          count.parentElement.setAttribute('aria-live', announce ? 'polite' : 'off');
-          count.textContent = `${flow.current + 1} of ${screens.length}`;
-        };
-        return flow;
+      const showTime = (t) => {
+        seek.value = t;
+        seek.setAttribute('aria-valuetext', `${clock(t)} of ${clock(length)}`);
+        time.textContent = `${clock(t)} / ${clock(length)}`;
+      };
+      const showState = () => {
+        const playing = !video.paused && !video.ended;
+        viewer.classList.toggle('is-playing', playing);
+        button.setAttribute('aria-label', playing ? 'Pause video' : 'Play video');
+      };
+      // the large play badge shows before the first play and again at the end
+      const started = (value) => viewer.classList.toggle('has-started', value);
+      const play = () => video.play().catch(() => {});   // if blocked, the play badge stays
+      // true while the visitor wants it stopped; reduced motion starts out that way
+      let held = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let inView = false;
+      const autoplay = () => { if (inView && !held && video.paused && !video.ended) play(); };
+      const toggle = () => {
+        held = !(video.paused || video.ended);
+        if (held) video.pause();
+        else play();
+      };
+      const measure = () => {
+        if (!Number.isFinite(video.duration)) return;
+        length = video.duration;
+        seek.max = length;
+        showTime(video.currentTime);
+      };
+
+      video.removeAttribute('controls');
+      controls.hidden = false;
+      viewer.classList.add('is-ready');
+      viewer.querySelector('.flow-screen').addEventListener('click', toggle);
+      button.addEventListener('click', toggle);
+      seek.addEventListener('input', () => {
+        const t = Number(seek.value);
+        video.currentTime = t;
+        started(true);
+        showTime(t);
       });
+      video.addEventListener('loadedmetadata', measure);
+      video.addEventListener('timeupdate', () => showTime(video.currentTime));
+      video.addEventListener('play', () => { started(true); showState(); });
+      video.addEventListener('pause', showState);
+      video.addEventListener('ended', () => { started(false); showState(); });
+      measure();
+      showState();
 
-      let paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      let onScreen = false;
-      let elapsed = 0;       // time the current screens have been showing, while running
-      let last = null;       // previous animation-frame time
-      let frame = null;
-      const held = () => flows.some((f) => f.hovered || f.focused);
-      const running = () => !paused && !held() && onScreen && !document.hidden;
-      // The high-fidelity flow leads. The low-fidelity flow starts on Login, which is the
-      // high-fidelity flow's 5th screen, so it follows 4 screens behind: it waits on Login
-      // through Info Screens 1-4, then the two step through matching screens together, and
-      // the two flows' final screens (Onboarding 15 and Onboarding 12) show together.
-      const [lofi, hifi] = flows;
-      const OFFSET = 4;
-      const followerIndex = (leadIndex) => (leadIndex === hifi.length - 1
-        ? lofi.length - 1
-        : Math.min(Math.max(leadIndex - OFFSET, 0), lofi.length - 1));
-      const advance = () => {
-        hifi.show(hifi.current + 1, false);
-        const target = followerIndex(hifi.current);
-        if (target !== lofi.current) lofi.show(target, false);
-      };
-      const drawBars = () => {
-        const progress = Math.min(elapsed / DELAY, 1);
-        hifi.bar.style.transform = `scaleX(${progress})`;
-        // the low-fidelity bar only fills when its screen is about to change
-        const willMove = followerIndex((hifi.current + 1) % hifi.length) !== lofi.current;
-        lofi.bar.style.transform = `scaleX(${willMove ? progress : 0})`;
-      };
-      const loop = (now) => {
-        if (last !== null) elapsed += now - last;
-        last = now;
-        if (elapsed >= DELAY) {
-          elapsed = 0;
-          advance();
-        }
-        drawBars();
-        frame = requestAnimationFrame(loop);
-      };
-      // start or stop the clock only when the running state changes; holding or pausing
-      // freezes the bars where they are, and they carry on from there
-      const sync = () => {
-        if (running()) {
-          if (frame === null) { last = null; frame = requestAnimationFrame(loop); }
-        } else if (frame !== null) {
-          cancelAnimationFrame(frame);
-          frame = null;
-        }
-      };
-      // after a manual step, give the new screen a full 5 seconds
-      const restart = () => { elapsed = 0; last = null; drawBars(); sync(); };
-      const setPaused = (value) => {
-        paused = value;
-        sync();
-      };
-
-      flows.forEach((flow) => {
-        const step = (by) => { flow.show(flow.current + by, true); restart(); };
-        flow.viewer.querySelector('.flow-screen').addEventListener('click', () => setPaused(!paused));
-        flow.viewer.querySelector('.flow-next').addEventListener('click', () => step(1));
-        flow.viewer.querySelector('.flow-prev').addEventListener('click', () => step(-1));
-        flow.viewer.addEventListener('keydown', (e) => {
-          if (e.key === 'ArrowRight') { step(1); e.preventDefault(); }
-          if (e.key === 'ArrowLeft') { step(-1); e.preventDefault(); }
-        });
-        // a mouse over the phone, or keyboard focus on its controls, holds both phones
-        flow.viewer.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') { flow.hovered = true; sync(); } });
-        flow.viewer.addEventListener('pointerleave', () => { flow.hovered = false; sync(); });
-        flow.viewer.addEventListener('focusin', (e) => { flow.focused = e.target.matches(':focus-visible'); sync(); });
-        flow.viewer.addEventListener('focusout', () => { flow.focused = false; sync(); });
-        flow.show(0, false);
-      });
-
-      document.addEventListener('visibilitychange', sync);
+      video.muted = true;   // browsers only let muted video start by itself
       if ('IntersectionObserver' in window) {
         new IntersectionObserver((entries) => {
-          onScreen = entries.some((entry) => entry.isIntersecting);
-          sync();
-        }, { threshold: 0.15 }).observe(viewers[0].closest('.row'));
+          const entry = entries[entries.length - 1];
+          inView = entry.intersectionRatio >= 0.49;
+          if (!entry.isIntersecting) video.pause();
+          else autoplay();
+        }, { threshold: [0, 0.5] }).observe(viewer.querySelector('.flow-screen'));
       } else {
-        onScreen = true;
+        inView = true;
+        autoplay();
       }
-      setPaused(paused);
-      drawBars();
     })();
   </script>
 </body>
